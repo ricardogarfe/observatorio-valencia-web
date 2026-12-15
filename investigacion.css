@@ -1,0 +1,32 @@
+#rows details {border-top:1px solid #ded7d4;padding:14px 0;overflow-wrap:anywhere}
+#rows summary {cursor:pointer;font-weight:650}
+#rows summary span {display:block;font-weight:400;font-size:14px;color:#62575b}
+#rows dt {font-weight:650}
+#rows dd {margin:4px 0 16px}
+#rows a {display:inline-block;margin:4px 0}
+#q {width:min(380px,100%)}
+.overview label {min-width:0;max-width:100%}
+.overview select {max-width:100%}
+.scroll {overflow:auto;max-height:400px;margin:12px 0}
+.scroll table {width:100%;font-variant-numeric:tabular-nums}
+.scroll th {position:sticky;top:0;background:#f4e8eb}
+.scroll td,.scroll th {text-align:right;padding:9px;white-space:nowrap}
+.scroll :is(td,th):first-child {text-align:left}
+#events {max-height:340px;overflow:auto}
+#tendencias h3 {margin-top:24px}
+.tabs a {padding:10px 0;font-weight:600}
+#signals {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(224px,100%),1fr));gap:12px;margin:18px 0}
+#signals a {border-radius:12px;background:#fffefa;border:1px solid var(--line);display:grid;gap:6px;padding:18px;text-decoration:none;color:var(--ink);font-weight:550}
+#signals strong {color:var(--accent);font-size:clamp(22px,2.4vw,36px);letter-spacing:-.04em}
+#signals small {color:var(--muted);font-weight:400}
+#signals a:hover,#signals a:focus-visible {border-color:var(--accent);background:#f9efef}
+#registro button {background:var(--accent);color:white;border-radius:7px;min-height:41px;border:0;padding:8px 14px;cursor:pointer}
+#registro .secondary {background:var(--soft);color:var(--accent)}
+#registro,#cambios,#tendencias {scroll-margin-top:12px}
+#hitos details {padding:12px 0;border-top:1px solid var(--line)}
+#hitos summary {cursor:pointer;font-weight:600}
+#milestones {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(172px,100%),1fr))}
+#milestones a {display:flex;flex-direction:column;justify-content:space-between;padding:14px;background:var(--soft);border-radius:8px;align-self:stretch;text-decoration:none}
+#milestones a:hover {text-decoration:underline}
+#milestones strong {display:block;font-size:23px}
+#matrix button {cursor:pointer}

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fuentes y metodología · Observatorio de València</title>
+  <link rel="stylesheet" href="observatorio.css?v=7">
+  <script src="observatorio.js?v=13" defer></script>
+  <link rel="stylesheet" href="obras.css">
+</head>
+<body>
+<nav class="site-nav" aria-label="Menú principal">
+  <div class="site-nav-inner">
+    <a class="site-brand" href="resumen.html">Observatorio de València</a>
+    <div class="site-links">
+      <a href="resumen.html">Visión general</a>
+      <a href="index.html">Viviendas turísticas</a>
+      <a href="obras.html">Obras y usos</a>
+      <a href="analisis.html">Análisis</a>
+      <a href="proyeccion.html">Proyección urbana</a>
+      <a href="investigacion.html">Investigación</a>
+      <a href="fuentes.html" aria-current="page">Fuentes</a>
+    </div>
+  </div>
+</nav>
+<main class="overview">
+  <header class="page-title"><h1>Fuentes y metodología</h1>
+    <p>Los selectores conservan tu consulta entre páginas. Cada fuente tiene su propio calendario y nivel de detalle.</p>
+  </header>
+  <section class="surface">
+    <h2>Cómo leer los indicadores</h2>
+    <p>Las cifras oficiales se muestran con su unidad. Las tasas, variaciones y sumas territoriales son cálculos del observatorio. «Parcial» indica cobertura incompleta y «No disponible» indica ausencia de dato. Un cero publicado conserva su valor.</p>
+    <p>La ficha agrupa por código municipal de barrio y distrito. Una zona con varias geometrías se cuenta una sola vez. Para comparar periodos se usan los cortes observados, sin interpolar los años intermedios.</p>
+  </section>
+  <section class="surface" id="padron"><h2>Población · padrón municipal</h2>
+    <p>Personas empadronadas a 1 de enero. El cambio porcentual divide la diferencia entre ambos cortes por la población inicial. Se comprueban las sumas por distrito y municipio y los años comunes entre ediciones.</p>
+    <p>Serie anual 2015–2025. El año de la columna determina el corte, que puede ser anterior a la edición del documento.</p>
+    <a href="https://www.valencia.es/estadistica/Padron/2017/Padron2017Cast.pdf">Padrón 2017</a> · <a href="https://www.valencia.es/estadistica/Padron/2024/Padron2024Cast.pdf">Padrón 2024</a> ·
+    <a href="https://www.valencia.es/estadistica/Padron/2023/Padron2023Cast.pdf#page=31">Padrón 2023</a> · <a href="https://www.valencia.es/estadistica/Padron/2025/Padron2025Cast.pdf#page=31">Padrón 2025</a>
+  </section>
+  <section class="surface" id="gva"><h2>Viviendas de uso turístico · cobertura parcial</h2>
+    <p>Registro GVA, último periodo de 2025. El proyecto asigna direcciones a barrios con confianza alta o media. La tasa divide las viviendas individuales asignadas por los residentes de 2025 y multiplica por 1.000. Un barrio sin asignaciones puede tener oferta turística. Los bloques y conjuntos se consultan aparte.</p>
+    <a href="https://dadesobertes.gva.es/dataset/dades-turisme-habitatges-comunitat-valenciana-2025">Registro y diccionario de la Generalitat</a> · <a href="index.html">Ver asignaciones</a>
+  </section>
+  <section class="surface" id="iae"><h2>Recibos IAE · actividad fiscal</h2>
+    <p>El Impuesto sobre Actividades Económicas cuenta recibos por ejercicio. «Actividad local» es el subconjunto vinculado a locales. Una empresa puede generar varios recibos. Las sumas se limitan a barrios publicados y se indica su cobertura. El último ejercicio puede estar incompleto.</p>
+    <a href="https://opendata.vlci.valencia.es/es/dataset/recibos_iae_2020-2026">Datos abiertos y diccionario del IAE</a> · <a href="analisis.html#iae">Ver ejercicios</a>
+  </section>
+  <section class="surface" id="parque">
+    <h2>Parque residencial y alquiler</h2>
+    <p>Catastro urbano a 24/01/2025. Las tablas 4 y 5 cuentan bienes de uso residencial, incluidas viviendas desocupadas. Las tablas 6 y 7 limitan la superficie construida a 24–700 m². La edad media se calcula para los inmuebles posteriores a 1800. Cada ámbito usa su media publicada.</p>
+    <p>Alquiler de 2023, tabla 6 del índice municipal basado en el sistema estatal. Se muestran el número de viviendas colectivas alquiladas y las medianas mensuales en euros y euros por metro cuadrado. El guion de la fuente significa menos de diez viviendas. La tabla agrupa siete barrios en tres filas. Se conservan las agrupaciones en la descarga y se evita repartirlas o promediar medianas para obtener datos distritales.</p>
+    <a href="https://www.valencia.es/estadistica/Anuario/2025/XLS_Cast/040402_CatastroInmobiliarioUrbano.xlsx">Catastro · XLSX</a> · <a href="https://www.valencia.es/estadistica/Anuario/2025/XLS_Cast/040307_CaracteristicasMercadoAlquiler.xlsx">Alquiler · XLSX</a> · <a href="datos_parque.json" download>Descargar datos, fuentes y huellas SHA-256</a>
+  </section>
+  <section class="surface" id="mercado">
+    <h2>Mercado residencial de la ciudad</h2>
+    <p>La tabla 2 del índice de alquiler recoge el número de viviendas colectivas alquiladas y sus medianas mensuales de 2014 a 2023. Para 2024, el Ministerio de Vivienda y Agenda Urbana distingue las transacciones de vivienda nueva y de segunda mano. La tasación media de vivienda libre se expresa en euros por metro cuadrado y no indica el importe pagado en una compraventa.</p>
+    <a href="https://www.valencia.es/estadistica/Anuario/2025/XLS_Cast/040304_TransaccionesInmobiliarias.xlsx">Transacciones · tabla 2</a> ·
+    <a href="https://www.valencia.es/estadistica/Anuario/2025/XLS_Cast/040302_TasacionesViviendaLibre.xlsx">Tasaciones · tabla 1</a>
+  </section>
+  <section class="surface" id="universidad">
+    <h2>Alojamiento universitario</h2>
+    <p>Selección del directorio de la UPV por dirección de València. Incluye modalidades diversas. Se identifican los colegios mayores adscritos y Damià Bonet con la lista de la UV y las residencias identificadas por la UPV, el Ayuntamiento o el propio centro. El nombre de cada centro enlaza a su referencia. Las demás entradas se mantienen por separado. Las plazas publicadas no miden ocupación ni disponibilidad actual.</p>
+    <p>Se cruza la vía y el número de portal con los polígonos municipales de barrio. Si el número falta o el cruce es ambiguo, la entrada queda sin barrio. La cobertura es parcial. El directorio y CATAV pueden solaparse y se consultan por separado. En CATAV se eliminan espacios sobrantes y se unifican las variantes PENSION y PENSIÓN.</p>
+    <a href="https://www.upv.es/perfiles/estudiante/alojamientos/residencias-y-colegios-mayores/">UPV</a> ·
+    <a href="https://www.uv.es/uvweb/universidad/es/universitat/estructura-organizativa/otras-estructuras/colegios-mayores-residencias/colegios-mayores-adscritos-1285979206874.html">UV</a> ·
+    <a href="https://geoportal.valencia.es/server/rest/services/OPENDATA/UrbanismoEInfraestructuras/MapServer/217">Portales</a> ·
+    <a href="datos_universitarios.json" download>Descargar directorio</a>
+  </section>
+  <section class="surface" id="obras"><h2>Licencias, usos y ejecución</h2>
+    <p>El Anuario municipal distingue licencias por uso, viviendas autorizadas y licencias de rehabilitación. La tabla 3 cuenta viviendas, la 5 recoge rehabilitaciones. Se conserva el distrito como escala mínima. Las fichas documentales identifican los hitos localizados y su fuente. Una autorización por sí sola deja pendiente la comprobación de la ejecución.</p>
+    <p>La ficha territorial añade la serie municipal de licencias de construcción de uso vivienda para 2015–2025. Cada CSV cubre los 19 distritos. El total municipal es la suma de esos distritos. Las columnas de ocupación quedan fuera del cálculo.</p>
+    <div id="licence-links">CSV por ejercicio · </div>
+    <div id="annual-links"></div>
+    <a href="analisis.html#expedientes">Consultar documentos por actuación</a>
+  </section>
+  <section class="surface"><h2>Alojamientos y planeamiento</h2>
+    <p>El CATAV distingue tipo, estado administrativo y plazas informadas. Sus registros pueden coincidir con la GVA y se presentan por separado. Los programas de actuación integrada (PAI) delimitan ámbitos de planeamiento y sus hitos administrativos. Para acreditar un cambio de uso se necesita documentación del inmueble.</p>
+    <a href="https://geoportal.valencia.es/server/rest/services/SERTIC/CATVAL/MapServer">CATAV</a> · <a href="https://geoportal.valencia.es/server/rest/services/OPENDATA/UrbanismoEInfraestructuras/MapServer/296">Registro PAI</a> · <a href="https://geoportal.valencia.es/server/rest/services/OPENDATA/UrbanismoEInfraestructuras/MapServer/298">Seguimiento PAI</a>
+  </section>
+  <section class="surface" id="proyeccion">
+    <h2>Proyección urbana y seguimiento documental</h2>
+    <p>La unidad es la ficha de actuación. Puede reunir varias autorizaciones de la misma promoción. Cada hito enlaza a su evidencia. Una nota municipal acredita el anuncio y una orden del día identifica asuntos previstos. Para confirmar un cambio de uso hacen falta documentos que acrediten ambos usos en el mismo inmueble.</p>
+    <p>Se suman viviendas de nueva planta con cantidad y año de fin explícitos hasta el horizonte seleccionado. Al inicio comunicado se añaden las autorizaciones comunicadas y después las propuestas. Son grupos acumulados. Los proyectos sin calendario se cuentan aparte. «No disponible» indica que faltan datos en la selección. Los resultados cubren una muestra parcial y no estiman las entregas futuras de la ciudad.</p>
+    <p>El informe compara recibos IAE solo en los barrios presentes en ambos ejercicios. La ficha estadística muestra la cobertura propia de cada año. El historial registra versiones locales. Una clave ausente puede deberse a cambios de cobertura o clasificación.</p>
+    <a href="proyeccion.html">Examinar actuaciones</a> · <a href="historial.json" download>Descargar historial de versiones</a>
+  </section>
+  <section class="surface">
+    <h2>Cobertura territorial y propuestas ciudadanas</h2>
+    <p>El inventario incluye fichas locales de noticias municipales y del registro PAI. Las fechas de comunicación se distinguen de las fechas de obra. Para asignar un PAI se comprueban los vértices del ámbito contra los polígonos municipales de barrio. La recepción de la urbanización no acredita la primera ocupación de los inmuebles.</p>
+    <p>La búsqueda de resoluciones hoteleras cubre referencias y direcciones publicadas en acuerdos y fuentes públicas indexadas. La ausencia de resultados posteriores no demuestra que la suspensión continúe.</p>
+    <p>Las páginas 6 a 24 del informe de València Participa 2025–2026 recogen las propuestas elegidas. Se conserva el barrio tal como figura en la tabla, con códigos municipales para los nombres identificados. Los totales por barrio pueden solaparse y las iniciativas pueden aparecer también en documentos de obra.</p>
+    <a href="https://www.valencia.es/documents/d/guest/1127-resultats-votacio-vlc-participa">Resultados municipales</a> · <a href="proyeccion.html#participa">Consultar propuestas</a>
+  </section>
+  <section class="surface" id="seguimiento-participa">
+    <h2>Cómo se comprueban las propuestas</h2>
+    <p>Se contrasta cada número del informe con su ficha en la edición 8 de <a href="https://vlcparticipa.valencia.es/budgets/8/results?locale=es">VLCParticipa</a>. La página individual publica hitos sin fecha. Conservamos sus etiquetas y la fecha de consulta. Si aparece «Ejecutado», la propuesta se cuenta una vez en esa categoría, aunque se repita el hito. La ejecución seguida de una nueva tramitación se separa para revisión. En los demás casos se distingue ejecución, tramitación, redacción o ausencia de hitos.</p>
+    <p>El filtro de contratación identifica expedientes distintos, que pueden cubrir varias propuestas. Se cotejan número, edición, objeto y localización. El buscador municipal de menores requiere seleccionar el intervalo de adjudicación. Las referencias sin número de propuesta en el contrato se indican como cruce por objeto y ubicación. Se ha buscado documentación adicional para proyectos identificables por objeto y ubicación. Es una búsqueda parcial. El contrato de servicios de una biblioteca o un carril bici puede limitarse a su proyecto técnico. La ejecución administrativa de la propuesta no garantiza la entrega de la obra.</p>
+    <p>El corte de 15/12/2026 incluye 2.278 filas del <a href="https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores">buscador de contratos menores</a> desde el 27/11/2025 y 237 del <a href="https://www.valencia.es/web/gobierno-abierto/buscador-2026">buscador general</a> formalizadas dentro del periodo. La última formalización localizada en este último es del 29/06/2026. Dos licitaciones de servicios se contrastaron además en Gobierto. Las filas pueden repetirse por lotes. La clasificación de obras y servicios procede del contrato.</p>
+    <p>En los 17 casos con mención de ejecución se distingue la intervención física confirmada por una fuente adicional, su alcance parcial y la falta de prueba. En el enlace de Sant Isidre se mantiene el barrio de la propuesta. El comunicado sitúa la ciclocalle en Camí Real. La ficha de la biblioteca de la Malva-rosa versa sobre servicios técnicos. Los estados de VLCParticipa corresponden al 14/12/2026.</p>
+    <a href="proyeccion.html#participa">Consultar el seguimiento y exportar CSV</a>
+  </section>
+<section class="surface" id="investigar"><h2>Cómo interpretar Investigación</h2>
+<p>El <a href="investigacion.html#registro">registro documental</a> une actuaciones y suspensiones por número exacto, y propuestas por identificador de VLCParticipa. Las claves locales son referencias de investigación. Una misma parcela puede tener varias actuaciones. Un contrato compartido se cuenta una vez por selección.</p>
+<p>La variación de población divide el cambio de residentes entre la población inicial. El cambio de recibos locales exige datos en ambos años. La cuota residencial divide las licencias de uso vivienda entre todas las licencias del distrito. Las diferencias entre cuotas se expresan en puntos porcentuales.</p>
+<p>Las fichas residenciales se agrupan por el último hito conocido. Los escenarios acumulados de Proyección incluyen únicamente viviendas con fin previsto dentro del horizonte. Los plazos históricos de urbanización miden días naturales entre replanteo y recepción en el registro PAI. No se asignan plazos a promociones sin fecha ni se infiere que estén ocupadas.</p>
+<p>El historial separa la fecha de consulta de los cambios en hitos, contratos y revisión material. El seguimiento hotelero exige revisar el contenido de las actas y las resoluciones posteriores. Una coincidencia de expediente solo abre una revisión.</p></section>
+<section class="surface" id="fuentes-hitos">
+<h2>Usos, finalización y primera ocupación</h2>
+<p><a href="investigacion.html#hitos">Consultar la matriz de los 87 barrios</a>. Cada celda cuenta fichas documentales. Pueden coexistir la finalización y la licencia en una misma ficha. La matriz incluye obras no residenciales y recepciones de urbanización. La categoría de trámites recoge solicitudes, suspensiones y recursos, sin asumir la ejecución.</p>
+<p>Se revisaron las 45 sesiones disponibles en el <a href="https://www.valencia.es/web/gobierno-abierto/cas/informacion-institucional/organizaci%C3%B3n/organos-de-gobierno/junta-de-gobierno">índice municipal de la Junta de Gobierno</a> del 9 de enero al 11 de diciembre de 2026 mediante búsqueda de términos y lectura de los acuerdos seleccionados. Las dos sesiones de diciembre solo tenían resumen al consultar. Las direcciones ocultas o en límites dudosos se conservan a escala de ciudad. El callejero municipal se contrasta con los polígonos de barrio. El tramo de calle sirve para localizar, sin identificar fincas registrales.</p>
+<p>Las <a href="https://www.valencia.es/documents/30838507/40962000/Cuentas%2BAnuales%2B2025%2BAUMSA%2B%28anonimizada%29.pdf/d968e22d-1b51-de56-fd86-94093ada7e64?t=1794231250453#page=103">cuentas de AUMSA de 2025</a> describen los hitos de cada promoción en las páginas 103–110. El informe se aprobó el 14/05/2026, según la página 112. El último hito recogido puede haber cambiado después. Las fechas de certificado, visado, recepción y primera ocupación se distinguen en la ficha. Las viviendas de cada promoción se cuentan una vez y las rehabilitaciones quedan fuera de la nueva planta.</p>
+<p>Los usos documentados comparan funciones previas y posteriores descritas por la administración, universidades, gestores culturales o prensa identificada en cada ficha. Una noticia de apertura permite documentar actividad, pero no sustituye al título habilitante. El año de revisión puede diferir del de apertura. Los usos de las naves se cuentan por edificio.</p>
+<p>La serie <a href="datos_ocupacion.json">T0002 de Estadística municipal</a> enlaza las tablas originales y sus firmas SHA-256. Se suman las viviendas con licencia de primera ocupación de los 19 distritos y se contrastan con los datos mensuales de ciudad. En 2019 y 2025 la tabla mensual consultada termina en junio. Los ceros publicados desde 2016 no son una medida de viviendas entregadas ni del número de declaraciones responsables. La <a href="https://sede.valencia.es/sede/registro/procedimiento/UR.LC.190?lang=1">sede municipal</a> describe esta última vía. No se imputan datos administrativos a los barrios.</p></section>
+</main>
+<script>
+document.addEventListener('DOMContentLoaded', () => Observatorio.ready.then(({works}) => {
+  for (let year=2015; year<=2025; year++) {
+    const link = document.createElement('a');
+    link.href = 'https://www.valencia.es/estadistica/MasAcc/'+year+'/Distritos/LicenciasConstruccionOcupacion/T0001_C.csv';
+    link.textContent = year;
+    document.getElementById('licence-links').append(link,' ');
+  }
+  for (const row of works.anuario_fuentes) {
+    const link = document.createElement('a');
+    link.href = row.fuente;
+    link.textContent = 'Licencias ' + row.periodo;
+    document.getElementById('annual-links').append(link,' · ');
+  }
+}));
+</script>
+</body></html>

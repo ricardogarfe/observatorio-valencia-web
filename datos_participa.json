@@ -1,0 +1,5650 @@
+{
+  "fuente": "https://www.valencia.es/documents/d/guest/1127-resultats-votacio-vlc-participa",
+  "edicion": "2025–2026",
+  "sha256": "9a33bed232c0db1fba1bd578a4b9008cc05a131b07fc9597dbe1907d807c4442",
+  "propuestas": [
+    {
+      "id": 9060,
+      "pagina": 6,
+      "distrito": 1,
+      "ambito": "El Pilar",
+      "barrios": [
+        14
+      ],
+      "titulo": "Ajardinem i reverdim les plaçes dures de Velluters",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9060",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8614,
+      "pagina": 6,
+      "distrito": 1,
+      "ambito": "Sant Fancesc",
+      "barrios": [
+        16
+      ],
+      "titulo": "Semáforos para ciclistas",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8614",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9340,
+      "pagina": 6,
+      "distrito": 1,
+      "ambito": "El Carme",
+      "barrios": [
+        13
+      ],
+      "titulo": "Ajardinar la Plaza Dramaturg Faust Hernandez Casajuana",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9340",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8135,
+      "pagina": 6,
+      "distrito": 1,
+      "ambito": "El Carme",
+      "barrios": [
+        13
+      ],
+      "titulo": "Mejora ambiental y social del Atlético del Turia CF",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8135",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8676,
+      "pagina": 6,
+      "distrito": 1,
+      "ambito": "El Carme",
+      "barrios": [
+        13
+      ],
+      "titulo": "Cancha baloncesto callejero en zona ajardinada de Guillem de Castro",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8676",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9373,
+      "pagina": 6,
+      "distrito": 1,
+      "ambito": "El Carme",
+      "barrios": [
+        13
+      ],
+      "titulo": "Mejora servicios urbanos y gestión sostenible de residuos",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9373",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9376,
+      "pagina": 6,
+      "distrito": 1,
+      "ambito": "El Pilar / El Botanic",
+      "barrios": [
+        14,
+        31
+      ],
+      "titulo": "Concurs d’idees per a usos al nou edifici sociocultural Moro Zeït",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9376",
+      "consulta": "2026-12-15",
+      "hitos": [],
+      "grupo": "No disponible",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9429,
+      "pagina": 6,
+      "distrito": 1,
+      "ambito": "El Carme",
+      "barrios": [
+        13
+      ],
+      "titulo": "Millora control de trànsit i recuperació espai públic al C/ Garcilaso",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9429",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9009,
+      "pagina": 6,
+      "distrito": 1,
+      "ambito": "El Carme",
+      "barrios": [
+        13
+      ],
+      "titulo": "Renovación Parque Infantil Centenar de la Ploma",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9009",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-07-10",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600025600",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            9009
+          ],
+          "detalle": "REDACCIÓN DE PROYECTO, DIRECCIÓN DE OBRA Y COORDINACIÓN DE SEGURIDAD Y SALUD EN FASE DE EJECUCIÓN DE LAS OBRAS DE \"REMODELACIÓN DEL PARQUE INFANTIL CENTENAR DE LA PLOMA\", EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 9009."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8361,
+      "pagina": 6,
+      "distrito": 1,
+      "ambito": "Distrito",
+      "barrios": [],
+      "titulo": "Fachadas ciegas que Hablan – Arte Urbano para Revitalizar",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8361",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9371,
+      "pagina": 7,
+      "distrito": 2,
+      "ambito": "Distrito",
+      "barrios": [],
+      "titulo": "Arbres en tots el carrers del Districte de l’Eixample",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9371",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-06-19",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600028000",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Obras",
+          "vinculo": "Número citado",
+          "propuestas": [
+            9371
+          ],
+          "detalle": "TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN LAS CALLES DEL DISTRITO DE EIXAMPLE, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA, PROPUESTA PARTICIPATIVA NÚM. 9371."
+        },
+        {
+          "fecha": "2026-09-25",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600049900",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7136,
+            7587,
+            8450,
+            8659,
+            8757,
+            9133,
+            9169,
+            9231,
+            9371,
+            9455,
+            9700
+          ],
+          "detalle": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LOS TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN DIVERSAS CALLES DE LA CIUDAD DE VALÈNCIA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 7136, 7587, 8450, 8659, 8757, 9133, 9169, 9231, 9371, 9455 Y 9700."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7798,
+      "pagina": 7,
+      "distrito": 2,
+      "ambito": "Russafa",
+      "barrios": [
+        21
+      ],
+      "titulo": "Polideportivo Ruzafa",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7798",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8719,
+      "pagina": 7,
+      "distrito": 2,
+      "ambito": "Distrito",
+      "barrios": [],
+      "titulo": "Acabar con las cacas de perros",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8719",
+      "consulta": "2026-12-15",
+      "hitos": [],
+      "grupo": "No disponible",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8615,
+      "pagina": 7,
+      "distrito": 2,
+      "ambito": "La Gran Vía",
+      "barrios": [
+        23
+      ],
+      "titulo": "Ampliación parque infantil de Goya (M. Gozalbo / Burriana / R. de València)",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8615",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-07-01",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600025000",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            8615
+          ],
+          "detalle": "REDACCIÓN DEL PROYECTO DE EJECUCIÓN, DIRECCIÓN DE OBRA Y COORDINACIÓN DE SEGURIDAD Y SALUD EN FASE DE EJECUCIÓN DE LAS OBRAS DE AMPLIACIÓN DEL PARQUE INFANTIL DE LA CALLE GOYA (CRUCE MAESTRO GOZALBO CON BURRIANA), EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 8615."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 9601,
+      "pagina": 7,
+      "distrito": 2,
+      "ambito": "El Pla del Remei",
+      "barrios": [
+        22
+      ],
+      "titulo": "Mejora accesibilidad al colegio CEIP SAN JUAN DE RIBERA",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9601",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600079500",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            6981,
+            7316,
+            8005,
+            8008,
+            8060,
+            8263,
+            9081,
+            9404,
+            9601,
+            9603
+          ],
+          "detalle": "RDC \"CREACIÓN DE PASOS DE PEATONES EN LA SAIDIA, RASCANYA, EL PLA DEL REAL, QUATRE CARRERES, PATRAIX, EXTRAMURS Y L’EIXAMPLE” DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 6981, 7316, 8005, 8008, 8060, 8263, 9081, 9404, 9601 Y 9603"
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 9603,
+      "pagina": 7,
+      "distrito": 2,
+      "ambito": "El Pla del Remei",
+      "barrios": [
+        22
+      ],
+      "titulo": "Consolidación de urbanización proximidad CEIP SAN JUAN DE RIBERA",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9603",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600079500",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            6981,
+            7316,
+            8005,
+            8008,
+            8060,
+            8263,
+            9081,
+            9404,
+            9601,
+            9603
+          ],
+          "detalle": "RDC \"CREACIÓN DE PASOS DE PEATONES EN LA SAIDIA, RASCANYA, EL PLA DEL REAL, QUATRE CARRERES, PATRAIX, EXTRAMURS Y L’EIXAMPLE” DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 6981, 7316, 8005, 8008, 8060, 8263, 9081, 9404, 9601 Y 9603"
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8219,
+      "pagina": 7,
+      "distrito": 2,
+      "ambito": "El Pla del Remei",
+      "barrios": [
+        22
+      ],
+      "titulo": "Redacción del proyecto de reurbanización de C/Serrano Morales",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8219",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7717,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "Distrito",
+      "barrios": [],
+      "titulo": "Reverdece tu barrio",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7717",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8757,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "La Petxina",
+      "barrios": [
+        33
+      ],
+      "titulo": "Recuperar los árboles caídos/talados",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8757",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-06-19",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600027000",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Obras",
+          "vinculo": "Número citado",
+          "propuestas": [
+            8757
+          ],
+          "detalle": "TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN LAS CALLES CALIXTO III, JUAN LLORENS Y ADYACENTES, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 8757."
+        },
+        {
+          "fecha": "2026-09-25",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600049900",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7136,
+            7587,
+            8450,
+            8659,
+            8757,
+            9133,
+            9169,
+            9231,
+            9371,
+            9455,
+            9700
+          ],
+          "detalle": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LOS TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN DIVERSAS CALLES DE LA CIUDAD DE VALÈNCIA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 7136, 7587, 8450, 8659, 8757, 9133, 9169, 9231, 9371, 9455 Y 9700."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 9349,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "Botànic/Roqueta",
+      "barrios": [
+        31,
+        32
+      ],
+      "titulo": "Creació d'un pas de vianants a la Gran Via Ferran el Catòlic",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9349",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9455,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "La Petxina",
+      "barrios": [
+        33
+      ],
+      "titulo": "Reposición de arbolado",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9455",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-06-19",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600028100",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Obras",
+          "vinculo": "Número citado",
+          "propuestas": [
+            9455
+          ],
+          "detalle": "TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS DE LAS CALLES JUAN LLORENS Y STA. MARÍA MICAELA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADNA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 9455."
+        },
+        {
+          "fecha": "2026-09-25",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600049900",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7136,
+            7587,
+            8450,
+            8659,
+            8757,
+            9133,
+            9169,
+            9231,
+            9371,
+            9455,
+            9700
+          ],
+          "detalle": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LOS TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN DIVERSAS CALLES DE LA CIUDAD DE VALÈNCIA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 7136, 7587, 8450, 8659, 8757, 9133, 9169, 9231, 9371, 9455 Y 9700."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 9081,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "La Petxina",
+      "barrios": [
+        33
+      ],
+      "titulo": "Repavimentació passatge Horticultor Corset - Santa María Micaela",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9081",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600079500",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            6981,
+            7316,
+            8005,
+            8008,
+            8060,
+            8263,
+            9081,
+            9404,
+            9601,
+            9603
+          ],
+          "detalle": "RDC \"CREACIÓN DE PASOS DE PEATONES EN LA SAIDIA, RASCANYA, EL PLA DEL REAL, QUATRE CARRERES, PATRAIX, EXTRAMURS Y L’EIXAMPLE” DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 6981, 7316, 8005, 8008, 8060, 8263, 9081, 9404, 9601 Y 9603"
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8407,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "El Botànic",
+      "barrios": [
+        31
+      ],
+      "titulo": "Continuar plantación árboles en el Barrio Botánico",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8407",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9232,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "El Botànic",
+      "barrios": [
+        31
+      ],
+      "titulo": "Plantación de árboles en calle Turia",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9232",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 6912,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "Arrancapins",
+      "barrios": [
+        34
+      ],
+      "titulo": "Un eje verde para Arrrancapins y Extramurs",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6912",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8329,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "El Botànic",
+      "barrios": [
+        31
+      ],
+      "titulo": "Plantación de árboles en la Calle Lepanto",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8329",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8007,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "La Petxina",
+      "barrios": [
+        33
+      ],
+      "titulo": "Mejora parque infantil jardín Pl. Horticultor Corset",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8007",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-05-26",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600025100",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            8007
+          ],
+          "detalle": "REDACCIÓN DEL PROYECTO PARA LA AMPLIACIÓN Y RENOVACIÓN DEL PARQUE DE LA PLAZA HORTICULTOR CORSET, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 8007."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8682,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "Arrancapins",
+      "barrios": [
+        34
+      ],
+      "titulo": "Supermanzana Abastos",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8682",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7293,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "La Roqueta",
+      "barrios": [
+        32
+      ],
+      "titulo": "Renaturalización y Recuperación de Espacio Público en La Roqueta",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7293",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7311,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "Arrancapins",
+      "barrios": [
+        34
+      ],
+      "titulo": "Compra llibres per a la Biblioteca d'Arrancapins-Eduardo Escalante (Abastos)",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7311",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8302,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "La Petxina",
+      "barrios": [
+        33
+      ],
+      "titulo": "Inst. lonas o techos para sombra en parques infantiles durante el verano",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8302",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8244,
+      "pagina": 8,
+      "distrito": 3,
+      "ambito": "Arrancapins",
+      "barrios": [
+        34
+      ],
+      "titulo": "Rehabilitación y readaptación del Mercado de Abastos",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8244",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7179,
+      "pagina": 9,
+      "distrito": 4,
+      "ambito": "Tendetes/Calvari",
+      "barrios": [
+        42,
+        43
+      ],
+      "titulo": "Renovación alumbrado calle Carrer del Cuirassat",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7179",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8502,
+      "pagina": 9,
+      "distrito": 4,
+      "ambito": "Sant Pau",
+      "barrios": [
+        44
+      ],
+      "titulo": "Completar la plantació d’arbres a les av. Mestre Rodrigo i General Avilés",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8502",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-11-03",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600099700",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            8502
+          ],
+          "detalle": "ESTUDIO DE VIABILIDAD PARA COMPLETAR LA PLANTACIÓN DE ARBOLADO EN LAS AVENIDAS MESTRE RODRIGO Y GENERAL AVILÉS, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA, VLC PARTICIPA 2025-2026, PROPUESTA NÚM. 8502."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 9520,
+      "pagina": 9,
+      "distrito": 4,
+      "ambito": "Sant Pau",
+      "barrios": [
+        44
+      ],
+      "titulo": "Actualización y renovación de libros de la Biblioteca Francesc Almela Vives",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9520",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7829,
+      "pagina": 9,
+      "distrito": 4,
+      "ambito": "Sant Pau",
+      "barrios": [
+        44
+      ],
+      "titulo": "Arreglo carril bici para evitar estrangulamiento vial en General Avilés",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7829",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9231,
+      "pagina": 9,
+      "distrito": 4,
+      "ambito": "Campanar",
+      "barrios": [
+        41
+      ],
+      "titulo": "Reposición de 18 árboles en la Avenida de Tirso de Molina",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9231",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-06-17",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600026600",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Obras",
+          "vinculo": "Número citado",
+          "propuestas": [
+            8450,
+            8659,
+            9231
+          ],
+          "detalle": "TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN LAS CALLES MAESTRO VALLS, TIRSO DE MOLINA Y AVDA. DE CATALUÑA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 8450, 8659 Y 9231."
+        },
+        {
+          "fecha": "2026-09-25",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600049900",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7136,
+            7587,
+            8450,
+            8659,
+            8757,
+            9133,
+            9169,
+            9231,
+            9371,
+            9455,
+            9700
+          ],
+          "detalle": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LOS TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN DIVERSAS CALLES DE LA CIUDAD DE VALÈNCIA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 7136, 7587, 8450, 8659, 8757, 9133, 9169, 9231, 9371, 9455 Y 9700."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7557,
+      "pagina": 9,
+      "distrito": 4,
+      "ambito": "Sant Pau",
+      "barrios": [
+        44
+      ],
+      "titulo": "Cambio sentido",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7557",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7583,
+      "pagina": 9,
+      "distrito": 4,
+      "ambito": "Campanar",
+      "barrios": [
+        41
+      ],
+      "titulo": "Continuación del carril bici en Av. Pío XII",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7583",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8862,
+      "pagina": 9,
+      "distrito": 4,
+      "ambito": "Sant Pau",
+      "barrios": [
+        44
+      ],
+      "titulo": "Colegio Giner de los Rios - Sombra para los peques",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8862",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-05-28",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600029300",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            8862
+          ],
+          "detalle": "REDACCIÓN DE PROYECTO PARA INSTALACIÓN DE ESTRUCTURA DE SOMBRA EN LA ZONA DE JUEGOS INFANTILES DEL JARDÍN DE LA PLAZA PROFESOR LÓPEZ IBOR, EN EL MARCO DE PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 8862."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 9174,
+      "pagina": 9,
+      "distrito": 4,
+      "ambito": "Sant Pau",
+      "barrios": [
+        44
+      ],
+      "titulo": "Inici instal.lacions esportives a l'aire lliure a l'IDE Sant Pau 2",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9174",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9169,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Sant Antoni",
+      "barrios": [
+        55
+      ],
+      "titulo": "Reposición arbolado seco, alcorques vacíos y tocones de árboles cortados",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9169",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-06-19",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600027300",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Obras",
+          "vinculo": "Número citado",
+          "propuestas": [
+            9169
+          ],
+          "detalle": "TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN LAS CALLES DEL BARRIO DE SANT ANTONI, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 9169."
+        },
+        {
+          "fecha": "2026-09-25",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600049900",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7136,
+            7587,
+            8450,
+            8659,
+            8757,
+            9133,
+            9169,
+            9231,
+            9371,
+            9455,
+            9700
+          ],
+          "detalle": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LOS TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN DIVERSAS CALLES DE LA CIUDAD DE VALÈNCIA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 7136, 7587, 8450, 8659, 8757, 9133, 9169, 9231, 9371, 9455 Y 9700."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8369,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Morvedre",
+      "barrios": [
+        52
+      ],
+      "titulo": "Más árboles en la calle",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8369",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7625,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Morvedre",
+      "barrios": [
+        52
+      ],
+      "titulo": "Estrechamiento de la acera cerca de Pont de Fusta",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7625",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7287,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Trinitat",
+      "barrios": [
+        53
+      ],
+      "titulo": "Dotar de más recursos a la Biblioteca de Vivers-Trinitar",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7287",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8542,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Trinitat",
+      "barrios": [
+        53
+      ],
+      "titulo": "Mejorar el tránsito por Viveros",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8542",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9648,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Sant Antoni",
+      "barrios": [
+        55
+      ],
+      "titulo": "Font d'aigua CEIP Max Aub",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9648",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Ejecución del proyecto"
+      ],
+      "grupo": "En ejecución",
+      "contrastes": [],
+      "revision": {
+        "resultado": "Sin prueba material adicional",
+        "lectura": "Sin confirmación de instalación de la fuente en el acceso al CEIP Max Aub.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 9176,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Sant Antoni",
+      "barrios": [
+        55
+      ],
+      "titulo": "Dignificación jardín existente en la Calle Sagunto",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9176",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8710,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Marxalenes",
+      "barrios": [
+        51
+      ],
+      "titulo": "Dotación material a la biblioteca Joanot Martorell.",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8710",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9067,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Morvedre",
+      "barrios": [
+        52
+      ],
+      "titulo": "Paso peatones en calle Ruaya cruce con calle Pepita",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9067",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8124,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Marxalenes",
+      "barrios": [
+        51
+      ],
+      "titulo": "Acera no compartida con carril bici en C. Reus enfrente del Colegio Santiago",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8124",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9457,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Tormos/ Marxalenes",
+      "barrios": [
+        54,
+        51
+      ],
+      "titulo": "Segregación carril bici tramos C/Just Ramírez, C/Reus, C/Ruaya y C/P. Suarez",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9457",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8214,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Trinitat",
+      "barrios": [
+        53
+      ],
+      "titulo": "Resaltos o badenes en pasos de peatones peligrosos",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8214",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 6981,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Distrito",
+      "barrios": [],
+      "titulo": "UNA ACERA DIGNA EN PARE FERRIS NUMERO 2",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6981",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600079500",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            6981,
+            7316,
+            8005,
+            8008,
+            8060,
+            8263,
+            9081,
+            9404,
+            9601,
+            9603
+          ],
+          "detalle": "RDC \"CREACIÓN DE PASOS DE PEATONES EN LA SAIDIA, RASCANYA, EL PLA DEL REAL, QUATRE CARRERES, PATRAIX, EXTRAMURS Y L’EIXAMPLE” DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 6981, 7316, 8005, 8008, 8060, 8263, 9081, 9404, 9601 Y 9603"
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8006,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Trinitat",
+      "barrios": [
+        53
+      ],
+      "titulo": "Semáforo frente al Museo Bellas Artes de Valencia",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8006",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8131,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Trinitat",
+      "barrios": [
+        53
+      ],
+      "titulo": "Mesas de Ping Pong en Viveros",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8131",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7967,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Sant Antoni",
+      "barrios": [
+        55
+      ],
+      "titulo": "Parque guardería Saint Thomas",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7967",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9644,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Morvedre",
+      "barrios": [
+        52
+      ],
+      "titulo": "Ampliació vorera Almassora",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9644",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600080300",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7317,
+            7398,
+            8621,
+            9184,
+            9301,
+            9644
+          ],
+          "detalle": "RDC INSTALACIÓN DE BANCOS EN LOS BARRIOS DE RASCANYA, BENICALAP, QUATRE CARRERES, JESÚS Y BENIMACLET” Y AMPLIACIÓN DE ACERA CALLE ALMAZORA DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 7317, 7398, 8621, 9184, 9301 Y 9644."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8060,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Trinitat",
+      "barrios": [
+        53
+      ],
+      "titulo": "Rampa de acceso a la acera frente al CEIP Vivers",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8060",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600079500",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            6981,
+            7316,
+            8005,
+            8008,
+            8060,
+            8263,
+            9081,
+            9404,
+            9601,
+            9603
+          ],
+          "detalle": "RDC \"CREACIÓN DE PASOS DE PEATONES EN LA SAIDIA, RASCANYA, EL PLA DEL REAL, QUATRE CARRERES, PATRAIX, EXTRAMURS Y L’EIXAMPLE” DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 6981, 7316, 8005, 8008, 8060, 8263, 9081, 9404, 9601 Y 9603"
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8583,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Sant Antoni",
+      "barrios": [
+        55
+      ],
+      "titulo": "Ampliación y mejora zona de juegos del Parque Infantil Jardín de Morvedre",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8583",
+      "consulta": "2026-12-15",
+      "hitos": [],
+      "grupo": "No disponible",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8417,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Marxalenes",
+      "barrios": [
+        51
+      ],
+      "titulo": "Remodelación vestuarios de la instalación del Campo de Rugby del río",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8417",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9198,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Marxalenes",
+      "barrios": [
+        51
+      ],
+      "titulo": "Porterías fútbol y redes contención balones campo de rugby del río",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9198",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8071,
+      "pagina": 10,
+      "distrito": 5,
+      "ambito": "Marxalenes",
+      "barrios": [
+        51
+      ],
+      "titulo": "Mejorar la seguridad del parque de socialización canina del parque Marxalenes",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8071",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9215,
+      "pagina": 11,
+      "distrito": 6,
+      "ambito": "Exposició",
+      "barrios": [
+        61
+      ],
+      "titulo": "Rehabilitación Tiovivo, y pergola de la Alameda",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9215",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9482,
+      "pagina": 11,
+      "distrito": 6,
+      "ambito": "Exposició",
+      "barrios": [
+        61
+      ],
+      "titulo": "MEDIDAS CONTRA AVES INVASORAS",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9482",
+      "consulta": "2026-12-15",
+      "hitos": [],
+      "grupo": "No disponible",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8569,
+      "pagina": 11,
+      "distrito": 6,
+      "ambito": "Mestalla",
+      "barrios": [
+        62
+      ],
+      "titulo": "PAVIMENTACIÓN DE ACERA EN CALLE GIL DOLZ - ALAMEDA",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8569",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7136,
+      "pagina": 11,
+      "distrito": 6,
+      "ambito": "Mestalla",
+      "barrios": [
+        62
+      ],
+      "titulo": "Reverdecer Cardenal Benlloch",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7136",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-06-19",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600026300",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Obras",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7136
+          ],
+          "detalle": "TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACIOS DE LA AV. CARDENAL BENLLOCH, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 7136."
+        },
+        {
+          "fecha": "2026-09-25",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600049900",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7136,
+            7587,
+            8450,
+            8659,
+            8757,
+            9133,
+            9169,
+            9231,
+            9371,
+            9455,
+            9700
+          ],
+          "detalle": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LOS TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN DIVERSAS CALLES DE LA CIUDAD DE VALÈNCIA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 7136, 7587, 8450, 8659, 8757, 9133, 9169, 9231, 9371, 9455 Y 9700."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8928,
+      "pagina": 11,
+      "distrito": 6,
+      "ambito": "Exposició",
+      "barrios": [
+        61
+      ],
+      "titulo": "Renovación parque Tabacalera",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8928",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7659,
+      "pagina": 11,
+      "distrito": 6,
+      "ambito": "Mestalla",
+      "barrios": [
+        62
+      ],
+      "titulo": "CALLE FINLANDIA - BADEN Y SEÑALIZACIÓN PASO PEATONES (AMADEO SABOYA)",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7659",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Ejecutado"
+      ],
+      "grupo": "Ejecutado",
+      "contrastes": [
+        {
+          "fecha": "2026-10-03",
+          "hito": "Ejecución comunicada",
+          "url": "https://www.valencia.es/es/-/tres-noves-actuacions-mobilitat-pressupostos-participatius",
+          "detalle": "El Ayuntamiento confirma dos señales en Finlàndia, a la altura de Pintor Ricardo Verde y Serrano Flores. No confirma el badén solicitado."
+        }
+      ],
+      "revision": {
+        "resultado": "Señalización",
+        "lectura": "Confirmación parcial. Se documenta señalización en Mestalla.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 6985,
+      "pagina": 11,
+      "distrito": 6,
+      "ambito": "Jaume roig",
+      "barrios": [
+        63
+      ],
+      "titulo": "Grandes Toboganes en zona Parque Infantil de Tráfic Jardines del Real - Viveros",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6985",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-06-29",
+          "hito": "Adjudicación",
+          "detalle": "Servicios de redacción, dirección de obra y coordinación de seguridad del parque de tráfico de Viveros. La nota identifica los grandes toboganes y la edición.",
+          "url": "https://www.valencia.es/es/-/ampliaci%C3%B3n-parque-infantil-viveros-val%C3%A8ncia"
+        },
+        {
+          "fecha": "2026-06-01",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600025500",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            6985
+          ],
+          "detalle": "REDACCIÓN DE PROYECTO, DIRECCIÓN DE OBRA Y COORDINACIÓN DE SEGURIDAD Y SALUD EN FASE DE EJECUCIÓN DE LAS OBRAS DE AMPLIACIÓN DEL PARQUE INFANTIL EN LOS JARDINES DEL REAL - VIVEROS, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 6985."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8004,
+      "pagina": 11,
+      "distrito": 6,
+      "ambito": "Distrito",
+      "barrios": [],
+      "titulo": "Iluminación carril bici del jardín del turia",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8004",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7360,
+      "pagina": 11,
+      "distrito": 6,
+      "ambito": "Ciutat Universitaria",
+      "barrios": [
+        64
+      ],
+      "titulo": "Calles de Ciudad Universitaria más verdes",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7360",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8263,
+      "pagina": 11,
+      "distrito": 6,
+      "ambito": "Jaume roig",
+      "barrios": [
+        63
+      ],
+      "titulo": "Paso de cebra en cruce C/ Bachiller con C/ Alemania",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8263",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600079500",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            6981,
+            7316,
+            8005,
+            8008,
+            8060,
+            8263,
+            9081,
+            9404,
+            9601,
+            9603
+          ],
+          "detalle": "RDC \"CREACIÓN DE PASOS DE PEATONES EN LA SAIDIA, RASCANYA, EL PLA DEL REAL, QUATRE CARRERES, PATRAIX, EXTRAMURS Y L’EIXAMPLE” DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 6981, 7316, 8005, 8008, 8060, 8263, 9081, 9404, 9601 Y 9603"
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 9260,
+      "pagina": 11,
+      "distrito": 6,
+      "ambito": "Mestalla",
+      "barrios": [
+        62
+      ],
+      "titulo": "Fondos bibliográficos Biblioteca Municipal Palau de la Exposición",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9260",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9404,
+      "pagina": 11,
+      "distrito": 6,
+      "ambito": "Jaume roig",
+      "barrios": [
+        63
+      ],
+      "titulo": "Mejora de accesos en el entorno del Colegio Alemán de Valencia",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9404",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600079500",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            6981,
+            7316,
+            8005,
+            8008,
+            8060,
+            8263,
+            9081,
+            9404,
+            9601,
+            9603
+          ],
+          "detalle": "RDC \"CREACIÓN DE PASOS DE PEATONES EN LA SAIDIA, RASCANYA, EL PLA DEL REAL, QUATRE CARRERES, PATRAIX, EXTRAMURS Y L’EIXAMPLE” DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 6981, 7316, 8005, 8008, 8060, 8263, 9081, 9404, 9601 Y 9603"
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7872,
+      "pagina": 11,
+      "distrito": 6,
+      "ambito": "Ciutat Universitaria",
+      "barrios": [
+        64
+      ],
+      "titulo": "Zona de actividades para mayores",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7872",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7944,
+      "pagina": 12,
+      "distrito": 7,
+      "ambito": "Nou Moles",
+      "barrios": [
+        71
+      ],
+      "titulo": "Sombra parque infantil Plaza Roma",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7944",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-05-29",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600029400",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7944
+          ],
+          "detalle": "REDACCIÓN DE PROYECTO PARA INSTALACIÓN DE ESTRUCTURA DE SOMBRA EN LA ZONA DE JUEGOS INFANTILES DE LA PL. ROMA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 7944."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8127,
+      "pagina": 12,
+      "distrito": 7,
+      "ambito": "Nou Moles",
+      "barrios": [
+        71
+      ],
+      "titulo": "Sombras para no morir bajo el sol",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8127",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9186,
+      "pagina": 12,
+      "distrito": 7,
+      "ambito": "Tres Forques",
+      "barrios": [
+        73
+      ],
+      "titulo": "Mejora de la biblioteca de Tres Forques / Lluís Fullana i Mira",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9186",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9071,
+      "pagina": 12,
+      "distrito": 7,
+      "ambito": "Tres Forques",
+      "barrios": [
+        73
+      ],
+      "titulo": "Remodelación integral del parque sito en Calle Llombai (Valencia) y alrededores",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9071",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7237,
+      "pagina": 12,
+      "distrito": 7,
+      "ambito": "Nou Moles",
+      "barrios": [
+        71
+      ],
+      "titulo": "Paso de peatones en intersección Torres y Democracia (zona CEIP 9 d’Octubre)",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7237",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8165,
+      "pagina": 12,
+      "distrito": 7,
+      "ambito": "Nou Moles",
+      "barrios": [
+        71
+      ],
+      "titulo": "Iluminación Pilota Valenciana",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8165",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7392,
+      "pagina": 12,
+      "distrito": 7,
+      "ambito": "Tres Forques",
+      "barrios": [
+        73
+      ],
+      "titulo": "Crear zonas de aparcamiento",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7392",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8638,
+      "pagina": 12,
+      "distrito": 7,
+      "ambito": "Nou Moles",
+      "barrios": [
+        71
+      ],
+      "titulo": "Remodelación Casa del Agua",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8638",
+      "consulta": "2026-12-15",
+      "hitos": [],
+      "grupo": "No disponible",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9243,
+      "pagina": 12,
+      "distrito": 7,
+      "ambito": "Tres Forques",
+      "barrios": [
+        73
+      ],
+      "titulo": "CONTROL DE TRÁFICO EN CALLE TRES FORQUES",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9243",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8024,
+      "pagina": 12,
+      "distrito": 7,
+      "ambito": "Soternes",
+      "barrios": [
+        72
+      ],
+      "titulo": "ASFALTAR SOLAR Calle Alcacer",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8024",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8410,
+      "pagina": 12,
+      "distrito": 7,
+      "ambito": "La Fontsanta",
+      "barrios": [
+        74
+      ],
+      "titulo": "Remodelación del Parque de la Plaza Doctor Berenguer Ferrer",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8410",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7212,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Patraix",
+      "barrios": [
+        81
+      ],
+      "titulo": "Ampliación del fondo bibliográfico de la biblioteca municipal Patraix-Azorín.",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7212",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8702,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Patraix",
+      "barrios": [
+        81
+      ],
+      "titulo": "AMPLIAR JUEGOS INFANTILES PLAZA PATRAIX",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8702",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-09-24",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600025800",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            8702
+          ],
+          "detalle": "REDACCIÓN DE PROYECTO, DIRECCIÓN DE OBRA Y COORDINACIÓN DE SEGURIDAD Y SALUD EN FASE DE EJECUCIÓN DE LAS OBRAS DE RENOVACIÓN DEL PARQUE INFANTIL DE LA PLAZA PATRAIX, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 8702."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 9333,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Distrito",
+      "barrios": [],
+      "titulo": "Murciélagos en la ciudad: controladores naturales de plagas.",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9333",
+      "consulta": "2026-12-15",
+      "hitos": [],
+      "grupo": "No disponible",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8339,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Patraix",
+      "barrios": [
+        81
+      ],
+      "titulo": "SOMBRA Y EQUIPAMIENTO EN EL ENTORNO DEL CENTRO DE SALUD PADRE JOFRÉ",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8339",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7889,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Patraix",
+      "barrios": [
+        81
+      ],
+      "titulo": "Fuente de chorros en el parque Enrique Granados de Patraix",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7889",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9127,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Safranar",
+      "barrios": [
+        84
+      ],
+      "titulo": "MEJORA Y AUMENTO ARBOLADO Y PEQ. ISLAS AJARDINADAS EN C. TRES FORQUES",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9127",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9132,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Vara de Quart/Safranar/Patraix",
+      "barrios": [
+        83,
+        84,
+        81
+      ],
+      "titulo": "ISLAS AJARDINADAS Y DE DOSEL ARBOLADO EN CALLE ARCHIDUQUE CARLOS",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9132",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8363,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "San Isidre",
+      "barrios": [
+        82
+      ],
+      "titulo": "REFORMA DEL PARQUE VIEJO DE SAN ISIDRO",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8363",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-06-18",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600044100",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            8363
+          ],
+          "detalle": "REDACCIÓN DEL PROYECTO PARA LA RENOVACIÓN DEL PARQUE DE LA CALLE DELS GREMIS – CALLE PERIODISTA MARIANO DE CAVIA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 8363."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7180,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Vara de Quart",
+      "barrios": [
+        83
+      ],
+      "titulo": "Arbolar el Polígono Vara de Quart",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7180",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7446,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Patraix",
+      "barrios": [
+        81
+      ],
+      "titulo": "Continuación Carril Bici Parque Enrique Granados y C/ Marqués de Elche",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7446",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8129,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Safranar",
+      "barrios": [
+        84
+      ],
+      "titulo": "Nuevo paso peatones cruce C/ Vall d’Uixó con C/ Fontanares",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8129",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9649,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "San Isidre",
+      "barrios": [
+        82
+      ],
+      "titulo": "CARRIL BICI EN SANT ISIDRE HASTA LA ESTACIÓN DE METRO Y CERCANÍAS",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9649",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Ejecutado"
+      ],
+      "grupo": "Ejecutado",
+      "contrastes": [
+        {
+          "fecha": "2026-10-03",
+          "hito": "Ejecución comunicada",
+          "url": "https://www.valencia.es/es/-/tres-noves-actuacions-mobilitat-pressupostos-participatius",
+          "detalle": "El Ayuntamiento confirma la señalización del vial de la plaza Jardí de Wangari Maathai como ciclocalle, el trazado que indica la observación técnica. El comunicado sitúa el vial en Camí Real y la votación atribuye la propuesta a Sant Isidre."
+        }
+      ],
+      "revision": {
+        "resultado": "Señalización",
+        "lectura": "Señalización de conexión ciclista. No acredita la construcción de un carril segregado.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 8304,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Patraix",
+      "barrios": [
+        81
+      ],
+      "titulo": "Instalación de lonas o techos para sombra en parques infantiles en verano",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8304",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-07-08",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600030000",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            8304
+          ],
+          "detalle": "REDACCIÓN DEL PROYECTO PARA LA INSTALACIÓN DE ESTRUCTURAS DE SOMBRA EN ZONAS DE JUEGOS INFANTILES DE DISTINTOS PARQUES DEL BARRIO DE PATRAIX, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 8304."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8008,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Patraix",
+      "barrios": [
+        81
+      ],
+      "titulo": "Paso de peatones",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8008",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600079500",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            6981,
+            7316,
+            8005,
+            8008,
+            8060,
+            8263,
+            9081,
+            9404,
+            9601,
+            9603
+          ],
+          "detalle": "RDC \"CREACIÓN DE PASOS DE PEATONES EN LA SAIDIA, RASCANYA, EL PLA DEL REAL, QUATRE CARRERES, PATRAIX, EXTRAMURS Y L’EIXAMPLE” DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 6981, 7316, 8005, 8008, 8060, 8263, 9081, 9404, 9601 Y 9603"
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 9105,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Patraix",
+      "barrios": [
+        81
+      ],
+      "titulo": "Reorganizar cruce de C. Calamocha-C. Barón de Patraix- C. Corazón de Jesús",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9105",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9382,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Safranar",
+      "barrios": [
+        84
+      ],
+      "titulo": "Mejora del parque de la calle Pío XI (a la altura del CEIP Humanista Mariner)",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9382",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9647,
+      "pagina": 13,
+      "distrito": 8,
+      "ambito": "Favara",
+      "barrios": [
+        85
+      ],
+      "titulo": "Carril bici en la calle Montesa",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9647",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8908,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "La Creu Coberta",
+      "barrios": [
+        93
+      ],
+      "titulo": "Plantar arbolado en calle San Vicente y carril bici.",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8908",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7198,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "Sant Marcel-lí",
+      "barrios": [
+        94
+      ],
+      "titulo": "Renovación y mejora del Parque de la Rambleta (San Marcelino)",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7198",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 6961,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "La Raïosa",
+      "barrios": [
+        91
+      ],
+      "titulo": "Reverdecer la Raïosa",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6961",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-06-08",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600030100",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            6961
+          ],
+          "detalle": "REDACCIÓN DE PROYECTO PARA GENERACION DE NUEVOS ALCORQUES Y PLANTACIÓN DE ARBOLADO EN CALLES DEL BARRIO DE LA RAIOSA, EN EL MARCO DE LOS PROCESOS DE PARTICIPACIÓN CIDADANA DECIDIM VLC.2022-2023, PROPUESTA PARTICIPATIVA NÚM. 5770 Y VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM 6961."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8866,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "Camí Real",
+      "barrios": [
+        95
+      ],
+      "titulo": "Conexión esencial entre barrios: San Marcelino–Valturia–Turianova-L ́Horta Sud",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8866",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7061,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "La Raïosa",
+      "barrios": [
+        91
+      ],
+      "titulo": "Arbolado urbano calle Jesús",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7061",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7114,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "Sant Marcel-lí",
+      "barrios": [
+        94
+      ],
+      "titulo": "COMPRA DE LIBROS PARA LA BIBLIOTECA CLARA SANTIRÓ I FONT",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7114",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9364,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "Camí Real",
+      "barrios": [
+        95
+      ],
+      "titulo": "Mejora de la movilidad ciclista y la seguridad vial, CEIP Professor Ramiro Jover",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9364",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8088,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "La Raïosa",
+      "barrios": [
+        91
+      ],
+      "titulo": "Renovar parque avenida Giorgeta 56",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8088",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-07-01",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600024900",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            8088
+          ],
+          "detalle": "REDACCIÓN DEL PROYECTO PARA LA RENOVACIÓN DEL PARQUE DE LA CALLE MILLARES / AV. GIORGETA 56, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 8088."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7108,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "La Creu Coberta",
+      "barrios": [
+        93
+      ],
+      "titulo": "Alumbrado y aceras calle Almudaina",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7108",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9185,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "Camí real",
+      "barrios": [
+        95
+      ],
+      "titulo": "Adecuación de las Rotondas del Barrio de Camí Real",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9185",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7772,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "Sant Marcel-lí",
+      "barrios": [
+        94
+      ],
+      "titulo": "Horts urbans",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7772",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7747,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "Camí Real",
+      "barrios": [
+        95
+      ],
+      "titulo": "INFRAESTRUCTURA HIGIENICO-SANITARIA EN INST. DEP. DE SAN MARCELINO",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7747",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9184,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "Camí Real",
+      "barrios": [
+        95
+      ],
+      "titulo": "Colocación de Bancos en el barrio de Camí Real",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9184",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600080300",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7317,
+            7398,
+            8621,
+            9184,
+            9301,
+            9644
+          ],
+          "detalle": "RDC INSTALACIÓN DE BANCOS EN LOS BARRIOS DE RASCANYA, BENICALAP, QUATRE CARRERES, JESÚS Y BENIMACLET” Y AMPLIACIÓN DE ACERA CALLE ALMAZORA DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 7317, 7398, 8621, 9184, 9301 Y 9644."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7863,
+      "pagina": 14,
+      "distrito": 9,
+      "ambito": "Camí Real",
+      "barrios": [
+        95
+      ],
+      "titulo": "VALLA PERIMETRAL EN INSTALACIONES DEPORTIVAS DE SAN MARCELINO",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7863",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7312,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Malilla",
+      "barrios": [
+        103
+      ],
+      "titulo": "LIBROS, JUEGOS DE MESA Y MATERIAL ELECTRÓNICO PARA BIBLIOTECA MALILLA",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7312",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Ejecución del proyecto"
+      ],
+      "grupo": "En ejecución",
+      "contrastes": [],
+      "revision": {
+        "resultado": "Suministro",
+        "lectura": "Libros, juegos y material electrónico. El suministro E01905202600054000 menciona Malilla y Trinitat, sin número de propuesta. No se computa como contrato vinculado.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 7048,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Malilla",
+      "barrios": [
+        103
+      ],
+      "titulo": "Renaturalización de la Carrera de Malilla",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7048",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8163,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Fonteta de Sant Lluís",
+      "barrios": [
+        104
+      ],
+      "titulo": "Plantar árboles en la mediana Ausiâs March",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8163",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7230,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Malilla",
+      "barrios": [
+        103
+      ],
+      "titulo": "TOLDOS ZONA INFANTIL PARQUE URBANO DE MALILLA",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7230",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9703,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Montolivet",
+      "barrios": [
+        101
+      ],
+      "titulo": "Árboles en la calle Luis Oliag",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9703",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8621,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Malilla",
+      "barrios": [
+        103
+      ],
+      "titulo": "Bancos en las aceras de Carrera Malilla",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8621",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600080300",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7317,
+            7398,
+            8621,
+            9184,
+            9301,
+            9644
+          ],
+          "detalle": "RDC INSTALACIÓN DE BANCOS EN LOS BARRIOS DE RASCANYA, BENICALAP, QUATRE CARRERES, JESÚS Y BENIMACLET” Y AMPLIACIÓN DE ACERA CALLE ALMAZORA DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 7317, 7398, 8621, 9184, 9301 Y 9644."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 9633,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Malilla",
+      "barrios": [
+        103
+      ],
+      "titulo": "Mejora de la seguridad vial en la rotonda de Joaquín Benlloch",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9633",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9123,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Montolivet",
+      "barrios": [
+        101
+      ],
+      "titulo": "NATURALIZACIÓN DE CALLES DE MONTEOLIVETE",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9123",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7309,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Montolivet",
+      "barrios": [
+        101
+      ],
+      "titulo": "REFORMA URBANA DE MONTOLIVET",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7309",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7681,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Na Rovella",
+      "barrios": [
+        105
+      ],
+      "titulo": "Dotación para incrementar el fondo de la biblioteca Joaquim Martí i Gadea",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7681",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9133,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Montolivet",
+      "barrios": [
+        101
+      ],
+      "titulo": "PONER ÁRBOLES EN ALCORQUES VACÍOS DE MONTEOLIVETE",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9133",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-06-19",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600027100",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Obras",
+          "vinculo": "Número citado",
+          "propuestas": [
+            9133
+          ],
+          "detalle": "TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN LAS CALLES DEL BARRIO DE MONTEOLIVETE, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA, PROPUESTA PARTICIPATIVA NÚM. 9133."
+        },
+        {
+          "fecha": "2026-09-25",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600049900",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7136,
+            7587,
+            8450,
+            8659,
+            8757,
+            9133,
+            9169,
+            9231,
+            9371,
+            9455,
+            9700
+          ],
+          "detalle": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LOS TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN DIVERSAS CALLES DE LA CIUDAD DE VALÈNCIA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 7136, 7587, 8450, 8659, 8757, 9133, 9169, 9231, 9371, 9455 Y 9700."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7356,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "En Corts",
+      "barrios": [
+        102
+      ],
+      "titulo": "Renovación del parque Blancanieves",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7356",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8150,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Malilla",
+      "barrios": [
+        103
+      ],
+      "titulo": "Árboles grandes zona turianova",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8150",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8208,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "C. Arts i les Ciències",
+      "barrios": [
+        107
+      ],
+      "titulo": "Creación de un Espacio Cívico y Cultural en Monteolivete",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8208",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Tramitación",
+        "Ejecución del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Ejecución con revisión",
+      "contrastes": [],
+      "revision": {
+        "resultado": "Sin prueba material adicional",
+        "lectura": "El portal alterna tramitación y ejecución. El título menciona Monteolivete y la tabla indica Ciutat de les Arts i de les Ciències. Faltan emplazamiento y evidencia de obra.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 8478,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Distrito",
+      "barrios": [],
+      "titulo": "INSTALACIÓN DE CÁMARAS DE VIGILANCIA EN DISTINTOS PARQUES Y JARDINES",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8478",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9058,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "C. Arts i les Ciències",
+      "barrios": [
+        107
+      ],
+      "titulo": "elevar pasos cebra en Av. Amado Granell Mesado",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9058",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7231,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Malilla",
+      "barrios": [
+        103
+      ],
+      "titulo": "AMPLIACIÓN ZONA DE JUEGOS PARQUE URBANO DE MALILLA",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7231",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8477,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Malilla",
+      "barrios": [
+        103
+      ],
+      "titulo": "CONSTRUCCIÓN TRES CANCHAS DE PETANCA EN EL PARQUE URBANO DE MALILLA",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8477",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7275,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Malilla",
+      "barrios": [
+        103
+      ],
+      "titulo": "Parque o espacio para Aparatos Biosaludables y Máquinas de Parque para mayores",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7275",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8031,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Montolivet",
+      "barrios": [
+        101
+      ],
+      "titulo": "Dotar de fuentes de Agua Tratada al Barrio de MontOlivet (AV MontOlivet).",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8031",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Ejecución del proyecto"
+      ],
+      "grupo": "En ejecución",
+      "contrastes": [],
+      "revision": {
+        "resultado": "Sin prueba material adicional",
+        "lectura": "Sin confirmación individualizada de las fuentes solicitadas en Mont-Olivet.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 8815,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Malilla",
+      "barrios": [
+        103
+      ],
+      "titulo": "GRADA CUBIERTA CON ESP. INFERIORES FUNCIONALES CAMPO FÚTBOL-8 MALILLA",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8815",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8720,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Malilla",
+      "barrios": [
+        103
+      ],
+      "titulo": "Transporte público para TURIANOVA: bus, metro y valenbisi",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8720",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8005,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "C. Arts i les Ciències",
+      "barrios": [
+        107
+      ],
+      "titulo": "Paso para peatones NECESARIO",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8005",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600079500",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            6981,
+            7316,
+            8005,
+            8008,
+            8060,
+            8263,
+            9081,
+            9404,
+            9601,
+            9603
+          ],
+          "detalle": "RDC \"CREACIÓN DE PASOS DE PEATONES EN LA SAIDIA, RASCANYA, EL PLA DEL REAL, QUATRE CARRERES, PATRAIX, EXTRAMURS Y L’EIXAMPLE” DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 6981, 7316, 8005, 8008, 8060, 8263, 9081, 9404, 9601 Y 9603"
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7034,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Malilla",
+      "barrios": [
+        103
+      ],
+      "titulo": "Nuevo paso peatones regulado por semáforos en Avenida Ausias March",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7034",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7858,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "Na Rovella",
+      "barrios": [
+        105
+      ],
+      "titulo": "Polideportivo San Luis",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7858",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7748,
+      "pagina": 15,
+      "distrito": 10,
+      "ambito": "La punta",
+      "barrios": [
+        106
+      ],
+      "titulo": "Modificación mediana Calle Moreras y mejora de accesos con semáforos",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7748",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9700,
+      "pagina": 16,
+      "distrito": 11,
+      "ambito": "Cabanyal-Canyamelar",
+      "barrios": [
+        112
+      ],
+      "titulo": "Árboles vivos",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9700",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-06-17",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600028200",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Obras",
+          "vinculo": "Número citado",
+          "propuestas": [
+            9700
+          ],
+          "detalle": "TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOCIÓN DE ALCORQUES VACÍOS DEL DISTRITO DE POBLATS MARÍTIMS, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 9700."
+        },
+        {
+          "fecha": "2026-09-25",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600049900",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7136,
+            7587,
+            8450,
+            8659,
+            8757,
+            9133,
+            9169,
+            9231,
+            9371,
+            9455,
+            9700
+          ],
+          "detalle": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LOS TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN DIVERSAS CALLES DE LA CIUDAD DE VALÈNCIA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 7136, 7587, 8450, 8659, 8757, 9133, 9169, 9231, 9371, 9455 Y 9700."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7116,
+      "pagina": 16,
+      "distrito": 11,
+      "ambito": "Cabanyal-Canyamelar",
+      "barrios": [
+        112
+      ],
+      "titulo": "Millorar el carril del Passeig Marítim",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7116",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8794,
+      "pagina": 16,
+      "distrito": 11,
+      "ambito": "Cabanyal-Canyamelar",
+      "barrios": [
+        112
+      ],
+      "titulo": "Materials per a la Biblioteca Casa de la Reina",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8794",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9608,
+      "pagina": 16,
+      "distrito": 11,
+      "ambito": "Cabanyal-Canyamelar",
+      "barrios": [
+        112
+      ],
+      "titulo": "Pavimentado y equipamiento del módulo de atletismo de Poblats Marítims",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9608",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9597,
+      "pagina": 16,
+      "distrito": 11,
+      "ambito": "Beteró",
+      "barrios": [
+        114
+      ],
+      "titulo": "Barrio de Beteró: Refugio climático frente las temperaturas extremas",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9597",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8250,
+      "pagina": 16,
+      "distrito": 11,
+      "ambito": "Cabanyal-Canyamelar",
+      "barrios": [
+        112
+      ],
+      "titulo": "Espai Artesà Cabanyal",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8250",
+      "consulta": "2026-12-15",
+      "hitos": [],
+      "grupo": "No disponible",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8286,
+      "pagina": 16,
+      "distrito": 11,
+      "ambito": "Cabanyal-Canyamelar",
+      "barrios": [
+        112
+      ],
+      "titulo": "Adecuar rasante calzada Pintor Ferrandis con José Benlliure",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8286",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7005,
+      "pagina": 16,
+      "distrito": 11,
+      "ambito": "La Malvarrosa",
+      "barrios": [
+        113
+      ],
+      "titulo": "Fuentes para rellenar botellas",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7005",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Ejecución del proyecto"
+      ],
+      "grupo": "En ejecución",
+      "contrastes": [],
+      "revision": {
+        "resultado": "Sin prueba material adicional",
+        "lectura": "Falta constancia de las instalaciones en los emplazamientos propuestos en la Malva-rosa.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 8995,
+      "pagina": 16,
+      "distrito": 11,
+      "ambito": "Cabanyal-Canyamelar",
+      "barrios": [
+        112
+      ],
+      "titulo": "Señales de tráfico para el colegio Chiner Villarroya.",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8995",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8524,
+      "pagina": 16,
+      "distrito": 11,
+      "ambito": "Cabanyal-Canyamelar",
+      "barrios": [
+        112
+      ],
+      "titulo": "Redacción del proyecto técnico para la futura Biblioteca de la Malvarrosa",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8524",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Ejecutado"
+      ],
+      "grupo": "Ejecutado",
+      "contrastes": [
+        {
+          "fecha": "2026-01-28",
+          "hito": "Preparación",
+          "detalle": "La comunicación municipal relaciona la biblioteca de la Malva-rosa con esta edición. Los pliegos se estaban preparando.",
+          "url": "https://www.valencia.es/es/-/ayuntamiento-impulsa-licitaci%C3%B3n-biblioteca-municipal-malvarrosa"
+        },
+        {
+          "fecha": "2026-09-02",
+          "hito": "Licitación",
+          "detalle": "Servicios técnicos de la biblioteca. Gobierto recoge el expediente 04101/2026/146-SEROB en evaluación. El portal marca la propuesta como ejecutada. Sin entrega acreditada del proyecto ni obra terminada.",
+          "url": "https://contratos.gobierto.es/licitaciones/5215731?locale=es",
+          "expediente": "04101/2026/146-SEROB",
+          "tipo": "Servicios",
+          "vinculo": "Edición, objeto y ubicación"
+        }
+      ],
+      "revision": {
+        "resultado": "Servicio técnico",
+        "lectura": "El objeto es redactar el proyecto de la biblioteca. El hito del portal no prueba la terminación de la biblioteca ni la entrega del proyecto.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 7940,
+      "pagina": 16,
+      "distrito": 11,
+      "ambito": "La Malvarrosa/La Carrasca(*)",
+      "barrios": [
+        113,
+        135
+      ],
+      "titulo": "ROTONDA o GIRO A IZQUIERDA",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7940",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 6947,
+      "pagina": 16,
+      "distrito": 11,
+      "ambito": "El Grau",
+      "barrios": [
+        111
+      ],
+      "titulo": "Carril bici Avda del Puerto",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6947",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-10-27",
+          "hito": "Licitación",
+          "detalle": "Redacción del proyecto del carril bici de la avenida del Puerto en tres tramos. La nota atribuye la iniciativa a la edición 2025–2026. La licitación no incluye construir el carril.",
+          "url": "https://www.valencia.es/es/-/licitaci%C3%B3n-redacci%C3%B3n-proyecto-carril-bici-avenida-del-puerto-val%C3%A8ncia"
+        },
+        {
+          "fecha": "2026-10-22",
+          "hito": "Licitación",
+          "expediente": "04101/2026/153-SEROB",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "url": "https://contratos.gobierto.es/licitaciones/5250076",
+          "detalle": "El anuncio identifica la propuesta 6947 y la edición 2025–2026. Redacción del proyecto entre la avenida de Aragón y Serrería."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7883,
+      "pagina": 17,
+      "distrito": 12,
+      "ambito": "La Creu del Grau",
+      "barrios": [
+        123
+      ],
+      "titulo": "SEGUNDA FASE DE REMODELACIÓN Y MEJORA DE LA PISCINA MUNICIPAL DE TRAFALGAR",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7883",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8450,
+      "pagina": 17,
+      "distrito": 12,
+      "ambito": "Aiora",
+      "barrios": [
+        121
+      ],
+      "titulo": "Replantación de árboles en los alcorques vacíos de la calle Maestro Valls.",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8450",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-06-17",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600026600",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Obras",
+          "vinculo": "Número citado",
+          "propuestas": [
+            8450,
+            8659,
+            9231
+          ],
+          "detalle": "TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN LAS CALLES MAESTRO VALLS, TIRSO DE MOLINA Y AVDA. DE CATALUÑA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 8450, 8659 Y 9231."
+        },
+        {
+          "fecha": "2026-09-25",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600049900",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7136,
+            7587,
+            8450,
+            8659,
+            8757,
+            9133,
+            9169,
+            9231,
+            9371,
+            9455,
+            9700
+          ],
+          "detalle": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LOS TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN DIVERSAS CALLES DE LA CIUDAD DE VALÈNCIA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 7136, 7587, 8450, 8659, 8757, 9133, 9169, 9231, 9371, 9455 Y 9700."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7387,
+      "pagina": 17,
+      "distrito": 12,
+      "ambito": "Camí Fondo",
+      "barrios": [
+        124
+      ],
+      "titulo": "Reforestación calle Río Escalona",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7387",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9019,
+      "pagina": 17,
+      "distrito": 12,
+      "ambito": "Aiora",
+      "barrios": [
+        121
+      ],
+      "titulo": "🌿 OMBRA I ARBRES A L'ESPLANADA D'AIORA 🌳",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9019",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7286,
+      "pagina": 17,
+      "distrito": 12,
+      "ambito": "La Creu del Grau",
+      "barrios": [
+        123
+      ],
+      "titulo": "Asfaltado solar C/ Carolina Álvarez para aparcamiento",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7286",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7690,
+      "pagina": 17,
+      "distrito": 12,
+      "ambito": "Camí Fondo",
+      "barrios": [
+        124
+      ],
+      "titulo": "Rehabilitació i millora del parc infantil Avda Balears amb Tomàs de Montanyana",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7690",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-05-26",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600025300",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7690
+          ],
+          "detalle": "REDACCIÓN DEL PROYECTO PARA LA RENOVACIÓN Y MEJORA DEL PARQUE DE LA AVENIDA BALEARES – CALLE LEBÓN, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADNA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 7690."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8917,
+      "pagina": 17,
+      "distrito": 12,
+      "ambito": "Aiora",
+      "barrios": [
+        121
+      ],
+      "titulo": "REURBANIZACIÓN - C. RAMIRO MAEZTU (ACERAS, ALUMBRADO, ARBOLADO Y CALZADA)",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8917",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 6906,
+      "pagina": 17,
+      "distrito": 12,
+      "ambito": "Penya-roja",
+      "barrios": [
+        125
+      ],
+      "titulo": "Nuevo paso de peatones en Paseo de la Alameda y Avda. Francia-Río Escalona",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6906",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7680,
+      "pagina": 18,
+      "distrito": 13,
+      "ambito": "Ciutat Jardí / L' Illa Perduda/ La carrasca",
+      "barrios": [
+        132,
+        131,
+        135
+      ],
+      "titulo": "AUMENTO SIGNIFICATIVO DEL ARBOLADO DE LA AVENIDA BLASCO IBAÑEZ",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7680",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7412,
+      "pagina": 18,
+      "distrito": 13,
+      "ambito": "Camí Fondo",
+      "barrios": [],
+      "titulo": "MEJORA ROTONDA CARRIL BICI MANUEL CANDELA JUSTO Y PASTOR",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7412",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8659,
+      "pagina": 18,
+      "distrito": 13,
+      "ambito": "La Carrasca",
+      "barrios": [
+        135
+      ],
+      "titulo": "Replantación de árboles en los alcorques vacíos",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8659",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-06-17",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600026600",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Obras",
+          "vinculo": "Número citado",
+          "propuestas": [
+            8450,
+            8659,
+            9231
+          ],
+          "detalle": "TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN LAS CALLES MAESTRO VALLS, TIRSO DE MOLINA Y AVDA. DE CATALUÑA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 8450, 8659 Y 9231."
+        },
+        {
+          "fecha": "2026-09-25",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600049900",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7136,
+            7587,
+            8450,
+            8659,
+            8757,
+            9133,
+            9169,
+            9231,
+            9371,
+            9455,
+            9700
+          ],
+          "detalle": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LOS TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN DIVERSAS CALLES DE LA CIUDAD DE VALÈNCIA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 7136, 7587, 8450, 8659, 8757, 9133, 9169, 9231, 9371, 9455 Y 9700."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 6986,
+      "pagina": 18,
+      "distrito": 13,
+      "ambito": "La Carrasca",
+      "barrios": [
+        135
+      ],
+      "titulo": "COMPRA DE LIBROS PARA LA BIBLIOTECA MUNICIPAL MARÍA MOLINER",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6986",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7385,
+      "pagina": 18,
+      "distrito": 13,
+      "ambito": "La Carrasca",
+      "barrios": [
+        135
+      ],
+      "titulo": "INVERTIR EN AJARDINAMIENTO DE LA CALLE SERPIS:",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7385",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7587,
+      "pagina": 18,
+      "distrito": 13,
+      "ambito": "Amistat /Vega Baixa",
+      "barrios": [
+        133,
+        134
+      ],
+      "titulo": "Arboles???",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7587",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-09-25",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600049900",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7136,
+            7587,
+            8450,
+            8659,
+            8757,
+            9133,
+            9169,
+            9231,
+            9371,
+            9455,
+            9700
+          ],
+          "detalle": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LOS TRABAJOS DE SUMINISTRO Y PLANTACIÓN DE ARBOLADO PARA LA REPOSICIÓN DE ALCORQUES VACÍOS EN DIVERSAS CALLES DE LA CIUDAD DE VALÈNCIA, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 7136, 7587, 8450, 8659, 8757, 9133, 9169, 9231, 9371, 9455 Y 9700."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 6878,
+      "pagina": 18,
+      "distrito": 13,
+      "ambito": "Ciutat Jardí",
+      "barrios": [
+        132
+      ],
+      "titulo": "UN GRAN PARQUE PARA COMPARTIR TODOS LOS VECINOS DE ALGIROS",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6878",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7273,
+      "pagina": 18,
+      "distrito": 13,
+      "ambito": "Ciutat Jardí",
+      "barrios": [
+        132
+      ],
+      "titulo": "Estudio seguridad vial sobre la peligrosidad del carril bici en Blasco Ibáñez",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7273",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7079,
+      "pagina": 18,
+      "distrito": 13,
+      "ambito": "Ciutat Jardí",
+      "barrios": [
+        132
+      ],
+      "titulo": "Iluminación Blasco Ibañez tramo Manuel Candela/Ramón Llull a Estación Cabañal",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7079",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9750,
+      "pagina": 18,
+      "distrito": 13,
+      "ambito": "Distrito",
+      "barrios": [],
+      "titulo": "SEÑALIZACION CICLOCALLES",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9750",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Ejecutado"
+      ],
+      "grupo": "Ejecutado",
+      "contrastes": [
+        {
+          "fecha": "2026-10-03",
+          "hito": "Contexto",
+          "url": "https://www.valencia.es/es/-/tres-noves-actuacions-mobilitat-pressupostos-participatius",
+          "detalle": "El Ayuntamiento menciona la ciclocalle de Serpis en Algirós. La propuesta es genérica y el comunicado no cita el número. No se asigna esta obra a la propuesta."
+        }
+      ],
+      "revision": {
+        "resultado": "Sin prueba material adicional",
+        "lectura": "La propuesta no concreta una calle que permita vincularla inequívocamente a la señalización publicada.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 9522,
+      "pagina": 18,
+      "distrito": 13,
+      "ambito": "La Carrasca",
+      "barrios": [
+        135
+      ],
+      "titulo": "Creación de un área de socialización de deportistas, clubes y escuelas en los",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9522",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 6863,
+      "pagina": 18,
+      "distrito": 13,
+      "ambito": "L'Amistat",
+      "barrios": [
+        133
+      ],
+      "titulo": "Carril bici Calle Yecla",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6863",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8973,
+      "pagina": 19,
+      "distrito": 14,
+      "ambito": "Benimaclet",
+      "barrios": [
+        141
+      ],
+      "titulo": "Polideportivo Benimaclet: Ampliación instalación deportiva",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8973",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9257,
+      "pagina": 19,
+      "distrito": 14,
+      "ambito": "Benimaclet",
+      "barrios": [
+        141
+      ],
+      "titulo": "REURBANITZACIÓ DE LA PLAÇA DE BENIMACLET I ELS SEUS VOLTANTS",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9257",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9320,
+      "pagina": 19,
+      "distrito": 14,
+      "ambito": "Benimaclet",
+      "barrios": [
+        141
+      ],
+      "titulo": "Plantar arboles grandes y fuentes",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9320",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Ejecución del proyecto"
+      ],
+      "grupo": "En ejecución",
+      "contrastes": [],
+      "revision": {
+        "resultado": "Sin prueba material adicional",
+        "lectura": "La estimación de bebederos en Benimaclet no confirma instalación ni plantación.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 7223,
+      "pagina": 19,
+      "distrito": 14,
+      "ambito": "Benimaclet",
+      "barrios": [
+        141
+      ],
+      "titulo": "BIBLIOTECA PÚBLICA MUNICIPAL CAROLA REIG",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7223",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 6892,
+      "pagina": 19,
+      "distrito": 14,
+      "ambito": "Benimaclet",
+      "barrios": [
+        141
+      ],
+      "titulo": "Un jardín y pista deportiva para las personas mayores",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6892",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Ejecución del proyecto",
+        "Ejecución del proyecto"
+      ],
+      "grupo": "En ejecución",
+      "contrastes": [],
+      "revision": {
+        "resultado": "Sin prueba material adicional",
+        "lectura": "No se ha verificado el inicio del jardín y la pista junto al centro de mayores de Benimaclet.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 7292,
+      "pagina": 19,
+      "distrito": 14,
+      "ambito": "Benimaclet",
+      "barrios": [
+        141
+      ],
+      "titulo": "Instalación de toldos de sombra en parques infantiles",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7292",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-05-26",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600028300",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7292,
+            7904
+          ],
+          "detalle": "REDACCIÓN DE PROYECTO PARA INSTALACIÓN DE ESTRUCTURAS DE SOMBRA EN LAS ZONAS DE JUEGOS INFANTILES DE LAS CALLES MURTA, GUARDIA CIVIL Y DOLORES MARQUÉS / AV. DE VALLADOLID, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 7292 Y 7904."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 8233,
+      "pagina": 19,
+      "distrito": 14,
+      "ambito": "Benimaclet",
+      "barrios": [
+        141
+      ],
+      "titulo": "Instal·lació de taules de pícnic al Parc de la Aranya (zona Espai Verd)",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8233",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8037,
+      "pagina": 19,
+      "distrito": 14,
+      "ambito": "Benimaclet",
+      "barrios": [
+        141
+      ],
+      "titulo": "Paso de peatones C/ Arquitecte Arnau con C/ Vicente Zaragozá y tranvía",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8037",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8558,
+      "pagina": 19,
+      "distrito": 14,
+      "ambito": "Cami Vera",
+      "barrios": [
+        142
+      ],
+      "titulo": "Aseos Públicos autolimpiables para Benimaclet",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8558",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9301,
+      "pagina": 19,
+      "distrito": 14,
+      "ambito": "Cami de Vera",
+      "barrios": [
+        142
+      ],
+      "titulo": "Instalación zona de sombra C/Arquitecto Arnau y bancos.",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9301",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600080300",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7317,
+            7398,
+            8621,
+            9184,
+            9301,
+            9644
+          ],
+          "detalle": "RDC INSTALACIÓN DE BANCOS EN LOS BARRIOS DE RASCANYA, BENICALAP, QUATRE CARRERES, JESÚS Y BENIMACLET” Y AMPLIACIÓN DE ACERA CALLE ALMAZORA DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 7317, 7398, 8621, 9184, 9301 Y 9644."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7904,
+      "pagina": 19,
+      "distrito": 14,
+      "ambito": "Cami de Vera",
+      "barrios": [
+        142
+      ],
+      "titulo": "Instalación de Sombra en el Parque Infantil Frente al Colegio de Benimaclet",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7904",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-05-26",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600028300",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7292,
+            7904
+          ],
+          "detalle": "REDACCIÓN DE PROYECTO PARA INSTALACIÓN DE ESTRUCTURAS DE SOMBRA EN LAS ZONAS DE JUEGOS INFANTILES DE LAS CALLES MURTA, GUARDIA CIVIL Y DOLORES MARQUÉS / AV. DE VALLADOLID, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTAS PARTICIPATIVAS NÚM. 7292 Y 7904."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7318,
+      "pagina": 20,
+      "distrito": 15,
+      "ambito": "Sant Llorens-Els Orriols",
+      "barrios": [
+        153,
+        151
+      ],
+      "titulo": "Mejora del alumbrado en Duque de Mandas y San Juan de la Peña",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7318",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-12-02",
+          "hito": "Adjudicación",
+          "expediente": "E01204202600024600",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Obras",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7318
+          ],
+          "detalle": "ADECUACIÓN DEL ALUMBRADO EN DIVERSAS CALLES DEL BARRIO DE ORRIOLS” (PROPUESTA PARTICIPATIVA 7318)."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7315,
+      "pagina": 20,
+      "distrito": 15,
+      "ambito": "Els Orriols",
+      "barrios": [
+        151
+      ],
+      "titulo": "Mejorar la seguridad del cruce de Duque de Mandas con Arquitecto Rodríguez",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7315",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Ejecutado"
+      ],
+      "grupo": "Ejecutado",
+      "contrastes": [
+        {
+          "fecha": "2026-10-03",
+          "hito": "Ejecución comunicada",
+          "detalle": "Repintado en el cruce de Duc de Mandas y Arquitecte Rodríguez en Orriols.",
+          "url": "https://www.valencia.es/es/-/tres-noves-actuacions-mobilitat-pressupostos-participatius",
+          "vinculo": "Edición, cruce y actuación"
+        }
+      ],
+      "revision": {
+        "resultado": "Señalización",
+        "lectura": "Repintado de señalización en Orriols. No consta una reforma integral del cruce.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 8279,
+      "pagina": 20,
+      "distrito": 15,
+      "ambito": "Torreﬁel-Els Orriols",
+      "barrios": [
+        152,
+        151
+      ],
+      "titulo": "Nou pas de zebra en l'encreuament de Constitució amb Pere Cabanes/Duc de Mandas",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8279",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7319,
+      "pagina": 20,
+      "distrito": 15,
+      "ambito": "Els Orriols",
+      "barrios": [
+        151
+      ],
+      "titulo": "Fuente de agua filtrada en el jardín de la C/Agustín Lara",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7319",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Ejecución del proyecto"
+      ],
+      "grupo": "En ejecución",
+      "contrastes": [],
+      "revision": {
+        "resultado": "Sin prueba material adicional",
+        "lectura": "No se ha verificado la fuente en el jardín de Agustín Lara. La recepción de la urbanización anterior no acredita esta instalación.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 7316,
+      "pagina": 20,
+      "distrito": 15,
+      "ambito": "Sant Llorens-Els Orriols",
+      "barrios": [
+        153,
+        151
+      ],
+      "titulo": "Asfaltado de las calles principales de Orriols",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7316",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600079500",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            6981,
+            7316,
+            8005,
+            8008,
+            8060,
+            8263,
+            9081,
+            9404,
+            9601,
+            9603
+          ],
+          "detalle": "RDC \"CREACIÓN DE PASOS DE PEATONES EN LA SAIDIA, RASCANYA, EL PLA DEL REAL, QUATRE CARRERES, PATRAIX, EXTRAMURS Y L’EIXAMPLE” DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 6981, 7316, 8005, 8008, 8060, 8263, 9081, 9404, 9601 Y 9603"
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7317,
+      "pagina": 20,
+      "distrito": 15,
+      "ambito": "Els Orriols",
+      "barrios": [
+        151
+      ],
+      "titulo": "Bancos en las calles de Orriols",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7317",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600080300",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7317,
+            7398,
+            8621,
+            9184,
+            9301,
+            9644
+          ],
+          "detalle": "RDC INSTALACIÓN DE BANCOS EN LOS BARRIOS DE RASCANYA, BENICALAP, QUATRE CARRERES, JESÚS Y BENIMACLET” Y AMPLIACIÓN DE ACERA CALLE ALMAZORA DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 7317, 7398, 8621, 9184, 9301 Y 9644."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7320,
+      "pagina": 20,
+      "distrito": 15,
+      "ambito": "Els Orriols",
+      "barrios": [
+        151
+      ],
+      "titulo": "Adquirir libros en valenciano para la biblioteca de Orriols",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7320",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8301,
+      "pagina": 20,
+      "distrito": 15,
+      "ambito": "Els Orriols",
+      "barrios": [
+        151
+      ],
+      "titulo": "Carril bici Reig Genovés - Colegio María Auxiliadora",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8301",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [
+        {
+          "fecha": "2026-11-17",
+          "hito": "Adjudicación",
+          "expediente": "E01801202601100400",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Objeto y ubicación",
+          "propuestas": [
+            8301
+          ],
+          "detalle": "REIG GENOVÉS - COLEGIO MARÍA AUXILIADORA"
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 7249,
+      "pagina": 20,
+      "distrito": 15,
+      "ambito": "Els Orriols",
+      "barrios": [
+        151
+      ],
+      "titulo": "BAJAR ACERA CARRIL BICI DE LA RONDA NORD QUE AÚN SIGUE PENDIENTE",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7249",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 6992,
+      "pagina": 20,
+      "distrito": 15,
+      "ambito": "Torreﬁel",
+      "barrios": [
+        152
+      ],
+      "titulo": "REHABILITACIÓN ALQUERÍA FALCÓ",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6992",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 6971,
+      "pagina": 20,
+      "distrito": 15,
+      "ambito": "Sant Llorens",
+      "barrios": [
+        153
+      ],
+      "titulo": "Modernizar el Polideportivo Orriols",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6971",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7232,
+      "pagina": 20,
+      "distrito": 15,
+      "ambito": "Torreﬁel",
+      "barrios": [
+        152
+      ],
+      "titulo": "Més arbres a Torrefiel",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7232",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7313,
+      "pagina": 20,
+      "distrito": 15,
+      "ambito": "Sant Llorens-Els Orriols",
+      "barrios": [
+        153,
+        151
+      ],
+      "titulo": "Igualar la anchura de la acera en Santiago Rusiñol",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7313",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7298,
+      "pagina": 21,
+      "distrito": 16,
+      "ambito": "Ciutat Fallera",
+      "barrios": [
+        162
+      ],
+      "titulo": "CENTRO CULTURAL CASINO DEL AMERICANO",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7298",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7398,
+      "pagina": 21,
+      "distrito": 16,
+      "ambito": "Benicalap",
+      "barrios": [
+        161
+      ],
+      "titulo": "BANCOS EN PLAZA DE LA IGLESIA Y CALLE JUAN DE ENCINA",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7398",
+      "consulta": "2026-12-15",
+      "hitos": [],
+      "grupo": "No disponible",
+      "contrastes": [
+        {
+          "fecha": "2026-10-28",
+          "hito": "Adjudicación",
+          "expediente": "E03401202600080300",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7317,
+            7398,
+            8621,
+            9184,
+            9301,
+            9644
+          ],
+          "detalle": "RDC INSTALACIÓN DE BANCOS EN LOS BARRIOS DE RASCANYA, BENICALAP, QUATRE CARRERES, JESÚS Y BENIMACLET” Y AMPLIACIÓN DE ACERA CALLE ALMAZORA DE LOS PRESUPUESTOS PARTICIPATIVOS VALENCIA PARTICIPA 2025-2026 NÚMERO DE PROPUESTAS 7317, 7398, 8621, 9184, 9301 Y 9644."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 9738,
+      "pagina": 21,
+      "distrito": 16,
+      "ambito": "Benicalap",
+      "barrios": [
+        161
+      ],
+      "titulo": "Proyecto de censo de ADN canino para perseguir las heces en la vía pública",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9738",
+      "consulta": "2026-12-15",
+      "hitos": [],
+      "grupo": "No disponible",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8451,
+      "pagina": 21,
+      "distrito": 16,
+      "ambito": "Benicalap",
+      "barrios": [
+        161
+      ],
+      "titulo": "MEJORA DE SEÑALIZACIÓN CRUCE C/ RÍO NERVIÓN Y C/ RÍO SEGRE",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8451",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Ejecutado"
+      ],
+      "grupo": "Ejecutado",
+      "contrastes": [
+        {
+          "fecha": "2026-10-03",
+          "hito": "Ejecución comunicada",
+          "detalle": "Mejora de la visibilidad y señalización en el cruce de Riu Nervión y Riu Segre en Benicalap.",
+          "url": "https://www.valencia.es/es/-/tres-noves-actuacions-mobilitat-pressupostos-participatius",
+          "vinculo": "Edición, cruce y actuación"
+        }
+      ],
+      "revision": {
+        "resultado": "Señalización",
+        "lectura": "Señalización y redistribución del aparcamiento en Benicalap.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 6862,
+      "pagina": 21,
+      "distrito": 16,
+      "ambito": "Benicalap",
+      "barrios": [
+        161
+      ],
+      "titulo": "Ajardinamiento solar Avda Ecuador",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6862",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 6923,
+      "pagina": 21,
+      "distrito": 16,
+      "ambito": "Benicalap",
+      "barrios": [
+        161
+      ],
+      "titulo": "Toldos en parques infantiles",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6923",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-07-03",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600026000",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            6923
+          ],
+          "detalle": "REDACCIÓN DE PROYECTO PARA LA INSTALACIÓN DE ESTRUCTURA DE SOMBRA EN LA ZONA DE JUEGOS INFANTILES DLE JARDÍN DE LA PLAZA JOSÉ MARÍA GIMÉNEZ FAYOS, EN EL MARCO EL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 6923."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 9358,
+      "pagina": 21,
+      "distrito": 16,
+      "ambito": "Benicalap",
+      "barrios": [
+        161
+      ],
+      "titulo": "Construcción cancha de baloncesto en Parc dels Congressos",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9358",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9672,
+      "pagina": 21,
+      "distrito": 16,
+      "ambito": "Benicalap",
+      "barrios": [
+        161
+      ],
+      "titulo": "CREAR ZONA VERDE INSONORIZACIÓN Y PROTECCIÓN AVDA HERMANOS MACHADO",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9672",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8043,
+      "pagina": 21,
+      "distrito": 16,
+      "ambito": "Benicalap",
+      "barrios": [
+        161
+      ],
+      "titulo": "Adecuacion Solar Riu Segre para Aparcamiento Publico",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8043",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8688,
+      "pagina": 22,
+      "distrito": 17,
+      "ambito": "Benifaraig Carpesa Borbotó",
+      "barrios": [
+        171,
+        173,
+        177
+      ],
+      "titulo": "Construcción, Rehabilitación y Mejora Instalación Deportiva en la Zona Norte",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8688",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9409,
+      "pagina": 22,
+      "distrito": 17,
+      "ambito": "Poble Nou",
+      "barrios": [
+        172
+      ],
+      "titulo": "REVISAR Y ARREGLAR LAS ACERAS EN POBLE NOU, CAMINO DE MONCADA",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9409",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8102,
+      "pagina": 22,
+      "distrito": 17,
+      "ambito": "Carpesa",
+      "barrios": [
+        173
+      ],
+      "titulo": "Trafico en Cl Reverendo Jose Valero, de Carpesa (Valencia)",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8102",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8221,
+      "pagina": 22,
+      "distrito": 17,
+      "ambito": "Benifaraig",
+      "barrios": [
+        171
+      ],
+      "titulo": "ARBOLES EN RUTA ESCOLAR",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8221",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8783,
+      "pagina": 22,
+      "distrito": 17,
+      "ambito": "Benifaraig",
+      "barrios": [
+        171
+      ],
+      "titulo": "Acceso al norte de Benifaraig por el interior",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8783",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8936,
+      "pagina": 22,
+      "distrito": 17,
+      "ambito": "Massarrojos",
+      "barrios": [
+        176
+      ],
+      "titulo": "Carril bici o ciclopeatonal al lado de la carretera Massarrojos a Rocafort VV6046",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8936",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8774,
+      "pagina": 22,
+      "distrito": 17,
+      "ambito": "Massarrojos",
+      "barrios": [
+        176
+      ],
+      "titulo": "Reduir la velocitat dels cotxes del carrer Rocafort (Massarrojos)",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8774",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8552,
+      "pagina": 22,
+      "distrito": 17,
+      "ambito": "Massarrojos",
+      "barrios": [
+        176
+      ],
+      "titulo": "Iluminación led en los pasos de peatones en C/ Doctor Andrés Piquer, Massarrojos",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8552",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9266,
+      "pagina": 22,
+      "distrito": 17,
+      "ambito": "Poble Nou, Borbotó",
+      "barrios": [
+        172,
+        177
+      ],
+      "titulo": "Asfaltado camino huerta",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9266",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9496,
+      "pagina": 22,
+      "distrito": 17,
+      "ambito": "Benifaraig",
+      "barrios": [
+        171
+      ],
+      "titulo": "RUTA ESCOLAR SEGURA CEIP MANUEL GONZALEZ MARTI BENIFARAIG",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9496",
+      "consulta": "2026-12-15",
+      "hitos": [],
+      "grupo": "No disponible",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9417,
+      "pagina": 23,
+      "distrito": 18,
+      "ambito": "Benimámet",
+      "barrios": [
+        181
+      ],
+      "titulo": "Arbres als carrers de Benimàmet",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9417",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7684,
+      "pagina": 23,
+      "distrito": 18,
+      "ambito": "Beniferri",
+      "barrios": [
+        182
+      ],
+      "titulo": "Acceso a Beniferri",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7684",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8374,
+      "pagina": 23,
+      "distrito": 18,
+      "ambito": "Benimámet",
+      "barrios": [
+        181
+      ],
+      "titulo": "FONT LUDICA",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8374",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7186,
+      "pagina": 23,
+      "distrito": 18,
+      "ambito": "Benimámet",
+      "barrios": [
+        181
+      ],
+      "titulo": "Polideportivo Benimàmet \"Ricardo Ten\"",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7186",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9598,
+      "pagina": 23,
+      "distrito": 18,
+      "ambito": "Benimámet",
+      "barrios": [
+        181
+      ],
+      "titulo": "Sombreado parque infantil",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9598",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7343,
+      "pagina": 23,
+      "distrito": 18,
+      "ambito": "Benimámet",
+      "barrios": [
+        181
+      ],
+      "titulo": "INSTALACIÓN EN PARQUE LINEAL PASOS DE PEATONES INTELIGENTES CON ILUMINACIÓ",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7343",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8392,
+      "pagina": 23,
+      "distrito": 18,
+      "ambito": "Benimámet",
+      "barrios": [
+        181
+      ],
+      "titulo": "PÉRGOLAS PARQUE LINEAL",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8392",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9559,
+      "pagina": 23,
+      "distrito": 18,
+      "ambito": "Benimámet",
+      "barrios": [
+        181
+      ],
+      "titulo": "CAMARAS DE SEGURIDAD",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9559",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8091,
+      "pagina": 23,
+      "distrito": 18,
+      "ambito": "Benimámet",
+      "barrios": [
+        181
+      ],
+      "titulo": "Poner sombra en la única pérgola que falta por cubrir zona Miniaturista Messegue",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8091",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7247,
+      "pagina": 23,
+      "distrito": 18,
+      "ambito": "Beniferri",
+      "barrios": [
+        182
+      ],
+      "titulo": "CAMBIO A ILUMINACION LED CAMPO DE FUTBOL BENIFERRI",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7247",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8461,
+      "pagina": 23,
+      "distrito": 18,
+      "ambito": "Benimámet",
+      "barrios": [
+        181
+      ],
+      "titulo": "ILUMINACIÓN PUMPTRACK DE BENIMAMET",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8461",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 6860,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "Forn d´Alcedo La Torre",
+      "barrios": [
+        191,
+        197
+      ],
+      "titulo": "Vía verde entre Horno de Alcedo y La Torre",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/6860",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 9765,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "La Torre",
+      "barrios": [
+        197
+      ],
+      "titulo": "Homenaje a los voluntarios DANA",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9765",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación",
+        "Ejecución del proyecto"
+      ],
+      "grupo": "En ejecución",
+      "contrastes": [
+        {
+          "fecha": "2026-11-06",
+          "hito": "Instalación confirmada",
+          "url": "https://www.valencia.es/es/-/instalaci%C3%B3n-monumento-personas-voluntarias-dana",
+          "detalle": "El Ayuntamiento confirma la instalación en la plaza de la iglesia de la Torre y su origen en la octava edición de los presupuestos participativos."
+        },
+        {
+          "fecha": "2026-10-22",
+          "hito": "Adjudicación",
+          "expediente": "E02001202600171000",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Obras",
+          "vinculo": "Objeto y ubicación",
+          "propuestas": [
+            9765
+          ],
+          "detalle": "CIMENTACIÓN E INSTALACIÓN ESCULTURA VOLUNTARIOS DE LA DANA EN EL BARRIO DE LA TORRE"
+        },
+        {
+          "fecha": "2026-10-01",
+          "hito": "Adjudicación",
+          "expediente": "E02001202600146300",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Objeto y ubicación",
+          "propuestas": [
+            9765
+          ],
+          "detalle": "ESCULTURA HOMENAJE A LOS VOLUNTARIOS DE LA DANA"
+        }
+      ],
+      "revision": {
+        "resultado": "Obra e instalación",
+        "lectura": "El contrato de obras cubre la cimentación y la instalación de la escultura. Hay confirmación material posterior a la adjudicación, aunque el portal mantiene el hito de ejecución.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 9011,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "La Torre",
+      "barrios": [
+        197
+      ],
+      "titulo": "Instalacion Estación Valenbisi en el Barrio de la Torre",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9011",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8332,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "Castellar-l´Oliveral",
+      "barrios": [
+        192
+      ],
+      "titulo": "Más árboles y zonas de sombra en Castellar- l’Oliveral",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8332",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7945,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "El Saler",
+      "barrios": [
+        194
+      ],
+      "titulo": "Mejora urgente del servicio de recogida de residuos en El Saler",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7945",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7564,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "El Saler",
+      "barrios": [
+        194
+      ],
+      "titulo": "ACTUALIZACIÓN PARQUE INFANTIL",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7564",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto",
+        "Tramitación"
+      ],
+      "grupo": "Tramitación",
+      "contrastes": [
+        {
+          "fecha": "2026-05-28",
+          "hito": "Adjudicación",
+          "expediente": "E04001202600025700",
+          "url": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+          "tipo": "Servicios",
+          "vinculo": "Número citado",
+          "propuestas": [
+            7564
+          ],
+          "detalle": "REDACCIÓN DE PROYECTO PARA LA ACTUALIZACION DEL PARQUE INFANTIL PUERTO DE LA ALBUFERA - EL SALER, EN EL MARCO DEL PROCESO DE PARTICIPACIÓN CIUDADANA VLC PARTICIPA 2025-2026, PROPUESTA PARTICIPATIVA NÚM. 7564."
+        }
+      ],
+      "revision": null
+    },
+    {
+      "id": 9120,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "La Torre",
+      "barrios": [
+        197
+      ],
+      "titulo": "Reparación muro colegio Padre Manjón y estructura anti palomas",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/9120",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Ejecutado",
+        "Tramitación",
+        "Ejecución del proyecto",
+        "Ejecutado"
+      ],
+      "grupo": "Ejecutado",
+      "contrastes": [],
+      "revision": {
+        "resultado": "Sin prueba material adicional",
+        "lectura": "El portal marca el muro del CEIP Padre Manjón como ejecutado. No se localizó un documento que confirme la reparación y la protección frente a palomas.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 8257,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "Pinedo",
+      "barrios": [
+        193
+      ],
+      "titulo": "Estación VALENBISI en Pinedo",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8257",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7002,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "La Torre",
+      "barrios": [
+        197
+      ],
+      "titulo": "Adelantamiento de la acera en pasos peatonales",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7002",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8865,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "Forn d´Alcedo",
+      "barrios": [
+        191
+      ],
+      "titulo": "Arbolado en las calles de Horno de Alcedo",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8865",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7628,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "El Saler",
+      "barrios": [
+        194
+      ],
+      "titulo": "Vivimos a fosques en el Saler",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7628",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7389,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "Castellar-l´Oliveral",
+      "barrios": [
+        192
+      ],
+      "titulo": "AUDITORI COBERT",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7389",
+      "consulta": "2026-12-15",
+      "hitos": [],
+      "grupo": "No disponible",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7870,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "Castellar-l´Oliveral",
+      "barrios": [
+        192
+      ],
+      "titulo": "Iluminacion Avda. Dr. Ruiz i Comes Castellar-L'Oliveral",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7870",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8264,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "El Perellonet",
+      "barrios": [
+        196
+      ],
+      "titulo": "REALIZACIÓN ACERAS",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8264",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7495,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "Forn d´Alcedo",
+      "barrios": [
+        191
+      ],
+      "titulo": "Asfaltado de la Entrada a Casa el Sereno en Horno de Alcedo.",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7495",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Ejecutado"
+      ],
+      "grupo": "Ejecutado",
+      "contrastes": [],
+      "revision": {
+        "resultado": "Sin prueba material adicional",
+        "lectura": "El asfaltado de la entrada a Casa el Sereno figura ejecutado. Las actuaciones generales en el Forn d’Alcedo no individualizan este tramo.",
+        "corte": "2026-12-15"
+      }
+    },
+    {
+      "id": 7701,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "La Torre",
+      "barrios": [
+        197
+      ],
+      "titulo": "Instalación de Paelleros y Torraores Públicos para Uso Vecinal. - LA TORRE",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7701",
+      "consulta": "2026-12-15",
+      "hitos": [],
+      "grupo": "No disponible",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 7103,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "El Palmar",
+      "barrios": [
+        195
+      ],
+      "titulo": "Mejoras Parques El Palmar",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/7103",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    },
+    {
+      "id": 8022,
+      "pagina": 24,
+      "distrito": 19,
+      "ambito": "El Saler",
+      "barrios": [
+        194
+      ],
+      "titulo": "Mejora integral de la gestión del aparcamiento en El Saler",
+      "seguimiento": "https://vlcparticipa.valencia.es/budgets/8/investments/8022",
+      "consulta": "2026-12-15",
+      "hitos": [
+        "Redacción del proyecto"
+      ],
+      "grupo": "Redacción",
+      "contrastes": [],
+      "revision": null
+    }
+  ],
+  "cruce": {
+    "corte": "2026-12-15",
+    "inicio": "2025-11-27",
+    "fuentes": [
+      {
+        "nombre": "menores",
+        "fuente": "https://www.valencia.es/cas/ayuntamiento/buscador-contratos-menores",
+        "filas": 2278,
+        "expedientes": 1365,
+        "desde": "2025-11-27",
+        "hasta": "2026-12-14"
+      },
+      {
+        "nombre": "general",
+        "fuente": "https://www.valencia.es/web/gobierno-abierto/buscador-2026",
+        "filas": 237,
+        "expedientes": 193,
+        "desde": "2025-12-01",
+        "hasta": "2026-06-29"
+      }
+    ],
+    "propuestas": 248
+  }
+}

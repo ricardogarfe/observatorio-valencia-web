@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Exploración local y agregada del inventario GVA de viviendas turísticas por barrio en València.">
+  <title>VUT por barrio · València</title>
+  <link rel="stylesheet" href="observatorio.css?v=7">
+  <script src="observatorio.js?v=13" defer></script>
+  <script src="mapa.js" defer></script>
+  <style>
+    :root { color-scheme: light; --ink:#252a2e; --muted:#687078; --line:#d8d9d6; --paper:#f7f6f2; --surface:#fff; --accent:#8c3450; --accent-soft:#f3e8ec; --zero:#e9e8e3; --nodata:#cfd3d5; --high:#f2dce3; --mid:#d9aab8; --low:#b86c83; --max:#76253f; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    main { max-width:1440px; margin:auto; padding:24px clamp(16px,3vw,40px) 48px; }
+    h1,h2,p { margin:0; }
+    h1 { font-size:clamp(24px,3vw,34px); letter-spacing:-.03em; font-weight:650; }
+    h2 { font-size:17px; font-weight:650; }
+    .intro { display:flex; justify-content:space-between; gap:24px; align-items:end; margin-bottom:20px; }
+    .subtitle { color:var(--muted); margin-top:5px; }
+    .cut { color:var(--muted); white-space:nowrap; font-size:13px; }
+    .metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:18px 0; }
+    .metric { padding:14px 16px; background:var(--surface); border:1px solid var(--line); border-radius:10px; }
+    .metric span { display:block; color:var(--muted); font-size:12px; }
+    .metric strong { display:block; margin-top:2px; font-size:23px; font-weight:650; font-variant-numeric:tabular-nums; }
+    .warning { padding:12px 14px; border-left:4px solid var(--accent); background:var(--accent-soft); margin:16px 0 22px; }
+    .warning strong { font-weight:650; }
+    .controls { display:flex; flex-wrap:wrap; align-items:end; gap:12px 18px; margin:0 0 16px; }
+    label { display:flex; flex-direction:column; gap:5px; font-size:12px; color:var(--muted); }
+    select,input { font:inherit; color:var(--ink); background:var(--surface); border:1px solid #aeb2b3; border-radius:6px; padding:8px 10px; min-height:40px; }
+    .check { flex-direction:row; align-items:center; min-height:40px; padding-top:16px; color:var(--ink); font-size:13px; }
+    .check input { min-height:0; }
+    .layout { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(360px,.85fr); gap:24px; align-items:start; }
+    .map-wrap { min-height:560px; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+    #map { display:block; width:100%; max-height:760px; }
+    .district-line { fill:none; stroke:#757b7d; stroke-width:.7; pointer-events:none; }
+    .neighborhood { stroke:#faf9f6; stroke-width:1.4; cursor:pointer; transition:fill .15s ease; }
+    .neighborhood:hover,.neighborhood:focus { stroke:#202326; stroke-width:2.4; outline:none; }
+    .neighborhood.selected { stroke:#202326; stroke-width:2.8; }
+    .legend { display:flex; align-items:center; gap:8px; color:var(--muted); font-size:12px; margin-top:4px; }
+    .swatches { display:flex; gap:3px; }
+    .swatches i { display:block; width:28px; height:12px; }
+    .detail { min-height:112px; padding:14px 0 16px; border-bottom:1px solid var(--line); }
+    .detail h2 { margin-bottom:8px; }
+    .detail p { color:var(--muted); }
+    .detail-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px 18px; }
+    .detail-grid span { display:block; color:var(--muted); font-size:12px; }
+    .detail-grid strong { font-size:16px; font-weight:650; font-variant-numeric:tabular-nums; }
+    .table-head { display:flex; justify-content:space-between; gap:12px; align-items:end; margin:18px 0 8px; }
+    .table-head h2 { margin-bottom:3px; }
+    .table-head p { font-size:12px; color:var(--muted); }
+    .table-scroll { overflow:auto; max-height:560px; border-top:1px solid var(--line); }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th,td { padding:9px 8px; border-bottom:1px solid var(--line); text-align:left; }
+    th { position:sticky; top:0; background:var(--paper); color:var(--muted); font-weight:600; z-index:1; }
+    td.num,th.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    tbody tr { cursor:pointer; }
+    tbody tr:hover,tbody tr.selected { background:var(--accent-soft); }
+    .method { margin-top:20px; padding-top:14px; border-top:1px solid var(--line); color:var(--muted); font-size:12px; }
+    .method p+p { margin-top:7px; }
+    .error { margin:24px 0; padding:14px; background:#fae8e6; color:#742f29; border-radius:8px; }
+    @media(max-width:900px) { .layout { grid-template-columns:1fr; } .map-wrap { min-height:420px; } #map { max-height:600px; } }
+    @media(max-width:600px) { main { padding-top:18px; } .intro { display:block; } .cut { margin-top:8px; } .metrics { grid-template-columns:1fr; gap:8px; } .metric { padding:10px 13px; } .metric strong { font-size:20px; } .check { padding-top:0; } .layout { grid-template-columns:minmax(0,1fr); } .map-wrap { min-height:340px; } .detail-grid { gap:8px; } }
+  </style>
+</head>
+<body>
+<nav class="site-nav" aria-label="Menú principal">
+  <div class="site-nav-inner">
+    <a class="site-brand" href="resumen.html">Observatorio de València</a>
+    <div class="site-links">
+      <a href="resumen.html">Visión general</a>
+      <a href="index.html" aria-current="page">Viviendas turísticas</a>
+      <a href="obras.html">Obras y usos</a>
+      <a href="analisis.html">Análisis</a>
+      <a href="proyeccion.html">Proyección urbana</a>
+      <a href="investigacion.html">Investigación</a>
+      <a href="fuentes.html">Fuentes</a>
+    </div>
+  </div>
+</nav>
+<main>
+  <header class="intro">
+    <div>
+      <h1>Viviendas turísticas por barrio</h1>
+      <p class="subtitle">Explorador local de València · inventario agregado y contexto</p>
+    </div>
+    <p class="cut">Corte GVA: enero 2025 · barrio oficial</p>
+  </header>
+
+  <section class="metrics" aria-label="Cobertura del inventario">
+    <div class="metric"><span>VUT individuales activas en el corte</span><strong>6.121</strong></div>
+    <div class="metric"><span>Asignadas a un barrio</span><strong>3.558 · 58,1 %</strong></div>
+    <div class="metric"><span>Barrios con alguna asignación</span><strong>77 de 87</strong></div>
+  </section>
+
+  <aside class="warning"><strong>Qué representa el mapa.</strong> De las 6.121 viviendas de uso turístico (VUT) individuales que figuraban de alta en el registro GVA de enero de 2025, el proyecto pudo asignar 3.558 a un barrio aproximando su posición en el callejero. Un cero significa que el método no asignó registros a ese barrio. <a href="https://dadesobertes.gva.es/dataset/dades-turisme-habitatges-comunitat-valenciana-2025">Registro GVA</a>.</aside>
+
+  <section class="controls" aria-label="Controles del mapa">
+    <label>Métrica
+      <select id="metric">
+        <option value="u_asignadas">VUT individuales asignadas</option>
+        <option value="u_por_1000">VUT asignadas por 1.000 residentes · parcial</option>
+        <option value="plazas_u">Plazas de VUT asignadas</option>
+        <option value="iae_local">Recibos IAE de actividad local · 2025</option>
+      </select>
+    </label>
+    <label id="confidence-wrap">Confianza (VUT asignadas)
+      <select id="confidence">
+        <option value="todas">Todas las asignaciones</option>
+        <option value="alta">Solo confianza alta</option>
+      </select>
+    </label>
+    <label>Buscar barrio
+      <input id="search" type="search" placeholder="Nombre del barrio" autocomplete="off">
+    </label>
+  </section>
+  <p id="metric-explanation" class="subtitle" aria-live="polite" style="margin-bottom:14px"></p>
+
+  <div class="layout">
+    <section aria-label="Mapa coroplético por barrio">
+      <div class="map-wrap"><svg id="map" viewBox="0 0 760 900" role="img" aria-label="Mapa de València por barrios. Selecciona un barrio para ver los indicadores."></svg></div>
+      <div class="legend" aria-label="Leyenda del mapa">
+        <span id="legend-low">Menos</span><div class="swatches"><i style="background:var(--zero)"></i><i style="background:var(--high)"></i><i style="background:var(--mid)"></i><i style="background:var(--low)"></i><i style="background:var(--max)"></i></div><span id="legend-high">Más</span>
+      </div>
+    </section>
+
+    <section aria-label="Detalle y tabla por barrio">
+      <div class="detail" id="detail" aria-live="polite"><h2>Selecciona un barrio</h2><p>Elige un área del mapa o una fila de la tabla.</p></div>
+      <div class="table-head"><div><h2>Barrios</h2><p id="row-count">87 barrios</p></div><button id="sort" type="button">Ordenar por métrica ↓</button></div>
+      <div class="table-scroll"><table><thead><tr><th>Barrio</th><th class="num" id="value-head">VUT</th></tr></thead><tbody id="rows"></tbody></table></div>
+    </section>
+  </div>
+
+  <footer class="method">
+    <p><strong>Registros, alojamientos y plazas.</strong> VUT individuales, bloques y conjuntos son categorías distintas del fichero GVA. Las plazas son la capacidad declarada. El registro recoge el estado administrativo del corte.</p>
+    <p><strong>Padrones y cartografía.</strong> La tasa usa las personas empadronadas a 1 de enero de 2025 como denominador. Los límites son los barrios oficiales del municipio. <a href="https://www.valencia.es/estadistica/Padron/2025/Padron2025Cast.pdf">Padrón municipal</a> · <a href="https://geoportal.valencia.es/server/rest/services/OPENDATA/UrbanismoEInfraestructuras/MapServer/224">Geoportal</a>.</p>
+    <p><strong>Recibos IAE.</strong> El Impuesto sobre Actividades Económicas registra recibos por ejercicio fiscal y barrio. «Actividad local» se refiere a recibos vinculados a actividades en locales físicos. <a href="https://opendata.vlci.valencia.es/es/dataset/recibos_iae_2020-2026">Diccionario municipal</a> · <a href="analisis.html#iae">Histórico por barrio</a>.</p>
+  </footer>
+  <div id="error" class="error" hidden></div>
+</main>
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  const svg = document.getElementById('map');
+  const rowsEl = document.getElementById('rows');
+  const detail = document.getElementById('detail');
+  const metricSelect = document.getElementById('metric');
+  const confidenceSelect = document.getElementById('confidence');
+  const searchInput = document.getElementById('search');
+  const errorEl = document.getElementById('error');
+  const NS = 'http://www.w3.org/2000/svg';
+  const colors = ['#f2dce3','#d9aab8','#b86c83','#76253f'];
+  let data = [];
+  let selectedCode = null;
+  let descending = true;
+
+  const fmt = value => value == null ? 'Sin dato' : new Intl.NumberFormat('es-ES',{maximumFractionDigits:2}).format(value);
+  const codeOf = p => String(p.codigo_barrio);
+  const metricTitle = () => metricSelect.options[metricSelect.selectedIndex].text;
+  const metricHelp = {
+    u_asignadas:'Número de viviendas individuales del registro GVA asignadas a cada barrio con el método del proyecto.',
+    u_por_1000:'VUT individuales asignadas divididas por las personas empadronadas en el barrio, por cada 1.000 residentes. La cobertura turística es parcial.',
+    plazas_u:'Capacidad declarada de las viviendas individuales asignadas, en plazas. Una vivienda puede declarar varias plazas.',
+    iae_local:'Número de recibos del Impuesto sobre Actividades Económicas vinculados a actividades en locales físicos durante el ejercicio 2025. Un local o entidad puede estar asociado a varios recibos.',
+  };
+  function valueOf(p) {
+    const mode = metricSelect.value;
+    const units = confidenceSelect.value === 'alta' ? p.u_confianza_alta : p.u_asignadas;
+    if (mode === 'u_asignadas') return units;
+    if (mode === 'u_por_1000') return p.poblacion_2025 ? units * 1000 / p.poblacion_2025 : null;
+    if (mode === 'plazas_u') return confidenceSelect.value === 'alta' ? p.plazas_u_confianza_alta : p.plazas_u;
+    return p.iae_recibos_actividad_local_2025;
+  }
+  function collectFeatures() {
+    return ValenciaMap.group(data.features, p => p.codigo_barrio);
+  }
+  function buildMap() {
+    const features = collectFeatures();
+    const {geometryPath} = ValenciaMap.projection(features.flatMap(f => f.geometries), 760, 900);
+    for (const item of features) {
+      const p=item.properties;
+      const path=document.createElementNS(NS,'path');
+      path.setAttribute('d',item.geometries.map(geometryPath).join(' '));
+      path.setAttribute('class','neighborhood');
+      path.setAttribute('data-code',p.codigo_barrio);
+      path.setAttribute('tabindex','0');
+      path.setAttribute('role','button');
+      path.setAttribute('aria-label',`${p.barrio}, ${fmt(p.u_asignadas)} VUT individuales asignadas`);
+      const title=document.createElementNS(NS,'title');
+      title.textContent=`${p.barrio} · ${fmt(p.u_asignadas)} VUT asignadas`;
+      path.appendChild(title);
+      path.addEventListener('click',()=>select(p.codigo_barrio));
+      path.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(p.codigo_barrio);}});
+      svg.appendChild(path);
+    }
+    recolor();
+  }
+  function filtered() {
+    const term=searchInput.value.trim().toLocaleLowerCase('es');
+    return collectFeatures().map(x=>x.properties).filter(p=>(!Observatorio.state.d || p.distrito_id === Observatorio.state.d) && p.barrio.toLocaleLowerCase('es').includes(term));
+  }
+  function recolor() {
+    document.getElementById('metric-explanation').textContent = metricHelp[metricSelect.value];
+    if(metricSelect.value==='iae_local') confidenceSelect.value='todas';
+    document.getElementById('confidence-wrap').style.display = metricSelect.value==='iae_local'?'none':'flex';
+    const all=collectFeatures().map(x=>x.properties);
+    const vals=all.map(valueOf).filter(v=>v!=null&&v>0).sort((a,b)=>a-b);
+    const cuts=[.25,.5,.75].map(q=>vals[Math.min(vals.length-1,Math.floor(q*(vals.length-1)))]);
+    for (const node of svg.querySelectorAll('.neighborhood')) {
+      const p=all.find(x=>codeOf(x)===node.dataset.code);
+      const v=valueOf(p);
+      let fill='var(--zero)';
+      if(v==null) fill='var(--nodata)';
+      else if(v>0) fill=colors[v<=cuts[0]?0:v<=cuts[1]?1:v<=cuts[2]?2:3];
+      node.style.fill=fill;
+      const label=`${p.barrio} · ${metricTitle()}: ${fmt(v)}`;
+      node.firstChild.textContent=label;
+      node.setAttribute('aria-label',label);
+    }
+    document.getElementById('legend-low').textContent=vals.length?`Menos (${fmt(vals[0])})`:'Sin valores';
+    document.getElementById('legend-high').textContent=vals.length?`Más (${fmt(vals[vals.length-1])})`:'';
+    document.getElementById('value-head').textContent=metricSelect.value==='u_por_1000'?'Por 1.000*':metricSelect.value==='iae_local'?'Recibos':'Valor';
+    drawRows();
+    if(selectedCode!=null) renderDetail(selectedCode);
+  }
+  function drawRows() {
+    const list=filtered().sort((a,b)=>{
+      const av=valueOf(a),bv=valueOf(b);
+      if(av==null&&bv==null) return a.barrio.localeCompare(b.barrio,'es');
+      if(av==null) return 1;if(bv==null)return -1;
+      return (descending?-1:1)*(av-bv);
+    });
+    rowsEl.replaceChildren();
+    for(const p of list){
+      const tr=document.createElement('tr');
+      tr.dataset.code=p.codigo_barrio;
+      if(String(selectedCode)===codeOf(p)) tr.classList.add('selected');
+      const name=document.createElement('td'); name.textContent=p.barrio;
+      const val=document.createElement('td'); val.className='num'; val.textContent=fmt(valueOf(p));
+      tr.append(name,val); tr.addEventListener('click',()=>select(p.codigo_barrio)); rowsEl.appendChild(tr);
+    }
+    document.getElementById('row-count').textContent=`${list.length} barrios · orden ${descending?'descendente':'ascendente'}`;
+  }
+  function renderDetail(code) {
+    const p=collectFeatures().map(x=>x.properties).find(x=>codeOf(x)===String(code));
+    if(!p)return;
+    const mode=confidenceSelect.value;
+    const units=mode==='alta'?p.u_confianza_alta:p.u_asignadas;
+    const confidenceLine=mode==='alta'?`${fmt(p.u_confianza_alta)} de alta confianza; 1.161 en la ciudad`:`${fmt(p.u_confianza_alta)} alta · ${fmt(p.u_confianza_media)} media`;
+    const seats=mode==='alta'?p.plazas_u_confianza_alta:p.plazas_u;
+    detail.innerHTML=`<h2>${p.barrio}</h2><div class="detail-grid"><div><span>VUT individuales asignadas</span><strong>${fmt(units)}</strong></div><div><span>Asignación</span><strong>${confidenceLine}</strong></div><div><span>Plazas VUT asignadas${mode==='alta'?' · alta confianza':''}</span><strong>${fmt(seats)}</strong></div><div><span>Asignadas por 1.000 residentes*</span><strong>${p.poblacion_2025?fmt(units*1000/p.poblacion_2025):'Sin dato'}</strong></div><div><span>Bloques / conjuntos</span><strong>${fmt(p.bloques)} / ${fmt(p.conjuntos)}</strong></div><div><span>Apartamentos declarados en bloques</span><strong>${fmt(p.apartamentos_bloques)}</strong></div><div><span>Recibos IAE actividad local · 2025</span><strong>${fmt(p.iae_recibos_actividad_local_2025)}</strong></div><div><span>Población · 01/01/2025</span><strong>${fmt(p.poblacion_2025)}</strong></div></div>`;
+    for(const row of rowsEl.querySelectorAll('tr')) row.classList.toggle('selected',row.dataset.code===String(code));
+    for(const path of svg.querySelectorAll('.neighborhood')) path.classList.toggle('selected',path.dataset.code===String(code));
+  }
+  function select(code){ Observatorio.set({b:Number(code)}); }
+  metricSelect.addEventListener('change',recolor);
+  confidenceSelect.addEventListener('change',recolor);
+  searchInput.addEventListener('input',drawRows);
+  document.getElementById('sort').addEventListener('click',()=>{descending=!descending;drawRows();});
+  Observatorio.load('datos_barrios.geojson').then(g => {
+    data = g;
+    buildMap();
+    const empty = detail.innerHTML;
+    Observatorio.subscribe(({b}) => {
+      selectedCode = b || null;
+      searchInput.value = '';
+      drawRows();
+      if (b) renderDetail(b);
+      else {
+        detail.innerHTML = empty;
+        svg.querySelectorAll('.selected').forEach(path => path.classList.remove('selected'));
+      }
+    });
+  }).catch(e=>{errorEl.hidden=false;errorEl.textContent=`No se pudieron cargar los datos locales: ${e.message}`;});
+});
+</script>
+</body>
+</html>

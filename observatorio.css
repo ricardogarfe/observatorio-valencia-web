@@ -1,0 +1,52 @@
+.site-nav { background:#31252a; color:#fff9f5; }
+.site-nav-inner { max-width:1440px; margin:auto; padding:0 clamp(16px,3vw,40px); display:flex; flex-wrap:wrap; align-items:center; gap:0 36px; }
+.site-brand { color:inherit; font-size:15px; font-weight:650; letter-spacing:-.02em; text-decoration:none; padding:12px 0; }
+.site-links { display:flex; align-items:stretch; gap:18px; }
+.site-links a { display:flex; align-items:center; min-height:46px; padding:0 3px; border-bottom:3px solid transparent; color:#e4d7da; text-decoration:none; font-size:14px; white-space:nowrap; }
+.site-links a:hover,.site-links a[aria-current="page"] { border-color:#efb3bf; color:#fff9f5; }
+@media (max-width:540px) { .site-nav-inner { gap:0 20px; } .site-links { gap:13px; } }
+.site-links { flex-wrap:wrap; gap:0 16px; }
+.scope { display:flex; flex-wrap:wrap; gap:10px 14px; align-items:end; max-width:1440px; margin:auto; padding:14px clamp(16px,3vw,40px); border-bottom:1px solid #ded7d4; }
+.scope label { display:grid; gap:3px; font-size:12px; font-weight:600; min-width:0; }
+.scope select,.scope button,.scope a { font:14px system-ui,sans-serif; min-height:38px; max-width:100%; }
+.scope button,.scope a { cursor:pointer; display:flex; align-items:center; background:none; border:none; color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
+.scope a { margin-left:auto; font-weight:600; }
+@media(max-width:620px) {
+  .scope label { flex:1 1 24%; }
+  .scope label:nth-child(-n+2) { flex-basis:44%; }
+  .scope select { width:100%; padding-inline:4px; }
+  .site-links a { min-height:36px; font-size:13px; }
+}
+.overview { max-width:1220px; }
+.overview .surface { margin-bottom:18px; }
+.overview p { max-width:90ch; margin:8px 0; }
+.overview #level { color:var(--accent); font-weight:650; }
+#highlights { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr)); gap:12px; }
+#highlights a { text-decoration:none; color:var(--ink); border-top:3px solid var(--accent); padding:16px; }
+#highlights a:hover { background:var(--soft); }
+#highlights strong { display:block; font-size:30px; letter-spacing:-.03em; }
+#highlights small { display:block; color:var(--muted); }
+.compare-head { display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between; }
+.compare-head label { display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:14px; max-width:100%; }
+.overview .table-scroll { overflow:auto; margin:16px 0; }
+.overview table { width:100%; font-variant-numeric:tabular-nums; font-size:14px; }
+.overview td,.overview th { text-align:right; padding:9px; white-space:nowrap; }
+.overview tr > :first-child { text-align:left; position:sticky; left:0; background:var(--surface); white-space:normal; min-width:118px; }
+.overview #comparison tr > :nth-child(2) { background:var(--soft); font-weight:600; }
+.overview #reviews a { display:block; padding:6px 0; }
+#comparison-chart > div { display:grid; grid-template-columns:minmax(80px,1fr) 3fr minmax(75px,1fr); align-items:center; gap:12px; padding:5px 0; font-size:14px; }
+#comparison-chart strong { text-align:right; font-variant-numeric:tabular-nums; }
+#comparison-chart > div > div { position:relative; background:#f6f3ef; }
+#comparison-chart > div > div::before { content:''; position:absolute; left:var(--origin); height:100%; border-left:1px solid #92868b; }
+#comparison-chart > div > div > div { height:16px; background:#87354d; }
+#comparison-chart .negative { background:#356473; }
+#reviews button { margin:5px 8px 0 0; }
+#licence-links a { display:inline-block; padding:4px; }
+.overview summary { cursor:pointer; font-size:18px; font-weight:650; }
+#area-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr)); gap:16px; }
+#area-list section { border-top:1px solid var(--line); padding-top:10px; }
+#area-list button,#chosen button { display:block; font:inherit; text-align:left; color:var(--accent); background:none; border:none; padding:6px 0; cursor:pointer; }
+#area-list button:hover { text-decoration:underline; }
+#chosen { display:flex; flex-wrap:wrap; gap:6px; }
+#chosen button { font-size:14px; padding:6px 10px; background:var(--soft); border-radius:7px; }
+#compare-info { color:var(--accent); }

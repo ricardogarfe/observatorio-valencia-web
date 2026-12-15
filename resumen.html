@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visión general · Observatorio de València</title>
+  <link rel="stylesheet" href="observatorio.css?v=8">
+  <script src="observatorio.js?v=13" defer></script>
+  <link rel="stylesheet" href="obras.css">
+</head>
+<body>
+<nav class="site-nav" aria-label="Menú principal">
+  <div class="site-nav-inner">
+    <a class="site-brand" href="resumen.html">Observatorio de València</a>
+    <div class="site-links">
+      <a href="resumen.html" aria-current="page">Visión general</a>
+      <a href="index.html">Viviendas turísticas</a>
+      <a href="obras.html">Obras y usos</a>
+      <a href="analisis.html">Análisis</a>
+      <a href="proyeccion.html">Proyección urbana</a>
+      <a href="investigacion.html">Investigación</a>
+      <a href="fuentes.html">Fuentes</a>
+    </div>
+  </div>
+</nav>
+<main class="overview">
+  <header class="page-title">
+    <p id="level">Visión general</p>
+    <h1 id="place">València</h1>
+    <p id="reading" role="status">Cargando indicadores…</p>
+  </header>
+  <div id="overview-data" hidden>
+    <details class="surface" id="directory">
+      <summary>Explorar los 87 barrios de València</summary>
+      <div class="controls"><label>Buscar barrio o distrito <input id="find-area" type="search" placeholder="Nombre del territorio"></label>
+        <span id="area-count" role="status"></span>
+      </div>
+      <p class="note">Cada barrio tiene ficha estadística. El año junto a su nombre identifica una revisión documental parcial disponible.</p>
+      <div id="area-list"></div>
+    </details>
+    <div id="highlights"></div>
+    <p><a href="investigacion.html">Investigar cambios por barrio, expedientes y escenarios →</a></p>
+    <section class="surface" id="comparador">
+      <div class="compare-head"><h2>Comparar territorios</h2>
+        <button id="export" class="secondary" type="button">Descargar CSV</button>
+      </div>
+      <div class="controls">
+        <label>Ámbito de comparación <select id="compare-mode">
+          <option value="profile">Ficha y contexto</option>
+          <option value="districts">Comparar distritos</option>
+          <option value="areas">Comparar barrios</option>
+        </select></label>
+        <label>Añadir <select id="compare"></select></label>
+        <button class="secondary" type="button" id="all-districts" hidden>Los 19 distritos</button>
+        <button class="secondary" type="button" id="clear-compare">Limpiar comparación</button>
+      </div>
+      <div id="chosen" aria-label="Territorios añadidos"></div>
+      <p id="compare-info" role="status"></p>
+      <p class="note">Las cifras de cada columna corresponden a su propio territorio. Las licencias se publican para la ciudad y los distritos.</p>
+      <div class="controls"><label>Indicador del gráfico
+        <select id="chart-metric">
+          <option value="population">Cambio de población (%)</option>
+          <option value="tourism">VUT asignadas por 1.000 residentes · 2025</option>
+          <option value="housing">Viviendas autorizadas por 1.000 residentes</option>
+        </select>
+      </label></div>
+      <div id="comparison-chart" aria-live="polite"></div>
+      <p class="note" id="chart-note"></p>
+      <div class="table-scroll"><table id="comparison"></table></div>
+      <p class="note" id="lodging-note"></p>
+      <a href="obras.html#turismo">Hoteles, hostales y alojamiento universitario</a>
+      <p class="note" id="housing-note"></p>
+      <a href="fuentes.html#parque">Consultar metodología de Catastro y alquiler</a>
+      <p class="note">IAE indica recibos fiscales. La cobertura cuenta barrios con datos. Las VUT son viviendas turísticas asignadas por el proyecto, con cobertura parcial.</p>
+    </section>
+    <section class="surface">
+      <h2 id="trend-title">Evolución</h2>
+      <p class="note" id="trend-description"></p>
+      <div class="table-scroll"><table id="trends"></table></div>
+      <p id="finding"></p>
+      <a href="analisis.html#barrios">Explorar los barrios</a> · <a href="obras.html#tendencias">Consultar licencias por uso</a>
+    </section>
+    <details class="surface" id="market" hidden>
+      <summary>Mercado residencial · municipio de València</summary>
+      <p class="note">Estas series corresponden a toda la ciudad, independientemente de la ficha seleccionada.</p>
+      <h3>Alquiler de vivienda colectiva · 2014–2023</h3>
+      <div class="table-scroll"><table id="rental-history"></table></div>
+      <h3>Transacciones de vivienda y tasaciones · 2024</h3>
+      <p id="market-reading"></p>
+      <div class="table-scroll"><table id="sales"></table></div>
+      <a href="fuentes.html#mercado">Definiciones y libros originales</a>
+    </details>
+    <section class="surface">
+      <h2>Inversiones participativas · 2025–2026</h2>
+      <p id="public-works"></p>
+      <a href="proyeccion.html?fase=Material#participa">Intervenciones confirmadas</a> ·
+      <a href="proyeccion.html?fase=Contratación#participa">Expedientes de contratación</a> ·
+      <a href="proyeccion.html#participa">Todas las propuestas</a>
+    </section>
+    <section class="surface"><h2>Seguimiento documental</h2><a href="proyeccion.html">Inventario y escenarios de todos los años</a>
+      <p id="documents"></p><div id="reviews"></div>
+    </section>
+    <a href="fuentes.html">Fuentes, metodología y cobertura</a>
+  </div>
+</main>
+<script src="resumen.js?v=12" defer></script>
+</body></html>

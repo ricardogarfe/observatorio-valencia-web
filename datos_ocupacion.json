@@ -1,0 +1,542 @@
+[
+  {
+    "anio": 2011,
+    "distritos": {
+      "1": 104,
+      "2": 51,
+      "3": 124,
+      "4": 39,
+      "5": 59,
+      "6": 0,
+      "7": 40,
+      "8": 106,
+      "9": 0,
+      "10": 185,
+      "11": 162,
+      "12": 118,
+      "13": 0,
+      "14": 16,
+      "15": 81,
+      "16": 234,
+      "17": 17,
+      "18": 144,
+      "19": 464
+    },
+    "total": 1944,
+    "meses": 12,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2011/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "0c420193f2b0363b9b39957f90a26ad1a76f460309b9c65d170694c6735453c0"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2011/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "fed6f96a5997617ae5c53d1eebb791bebb9ce305c3846abe73ffb481f3cc829e"
+      }
+    ]
+  },
+  {
+    "anio": 2012,
+    "distritos": {
+      "1": 158,
+      "2": 103,
+      "3": 12,
+      "4": 2,
+      "5": 0,
+      "6": 80,
+      "7": 1,
+      "8": 273,
+      "9": 23,
+      "10": 216,
+      "11": 41,
+      "12": 2,
+      "13": 0,
+      "14": 49,
+      "15": 1,
+      "16": 52,
+      "17": 10,
+      "18": 32,
+      "19": 19
+    },
+    "total": 1074,
+    "meses": 12,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2012/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "ad6ba9344bedce4d12c5fdb77749baca96df4b1a3c49a7a2695f98b4bfea26a9"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2012/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "cc17eec07481770f085455e9b59c76f65a9362482785393baadf938958fd7f33"
+      }
+    ]
+  },
+  {
+    "anio": 2013,
+    "distritos": {
+      "1": 111,
+      "2": 22,
+      "3": 51,
+      "4": 0,
+      "5": 1,
+      "6": 1,
+      "7": 2,
+      "8": 2,
+      "9": 0,
+      "10": 2,
+      "11": 20,
+      "12": 0,
+      "13": 0,
+      "14": 3,
+      "15": 0,
+      "16": 2,
+      "17": 70,
+      "18": 7,
+      "19": 149
+    },
+    "total": 443,
+    "meses": 12,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2013/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "2bd9a23f486cfc1dc394724b1c1cbfb05478ed56eb286cd61c3f5f97c6dbff9b"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2013/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "6c68c593c632a2533bf81d543cf50115b595c155917c0e8547edba3081096667"
+      }
+    ]
+  },
+  {
+    "anio": 2014,
+    "distritos": {
+      "1": 95,
+      "2": 1,
+      "3": 12,
+      "4": 0,
+      "5": 6,
+      "6": 2,
+      "7": 0,
+      "8": 37,
+      "9": 3,
+      "10": 127,
+      "11": 14,
+      "12": 51,
+      "13": 0,
+      "14": 1,
+      "15": 0,
+      "16": 10,
+      "17": 5,
+      "18": 2,
+      "19": 5
+    },
+    "total": 371,
+    "meses": 12,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2014/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "de608decb40a7bb618c47486acc5f82fa32a4d00851e90d11e64e0ecac07231f"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2014/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "66ce5c9702c5b0283abccca6cd51d59ac24572278a57bba91784f6905b1fa1c4"
+      }
+    ]
+  },
+  {
+    "anio": 2015,
+    "distritos": {
+      "1": 21,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 1,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 1
+    },
+    "total": 23,
+    "meses": 12,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2015/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "7575d19c85b66ecb9c36d79d3fb746c9db87618bec7d308fbae615dd2f9a6d54"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2015/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "0d8f583816c651255ebc2ad9956eff5d32efe23697ab3b0fc40860e4155a8217"
+      }
+    ]
+  },
+  {
+    "anio": 2016,
+    "distritos": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "total": 0,
+    "meses": 12,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2016/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "907bb269ba4d9b1722e042aad30bdb854e8bfe2023b1bda76b15e42c6fb16ae7"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2016/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "7e0f4e8ab2fb86f0c979fc2b3a267430692e3ec580315aa78cb4b98b0dc189d4"
+      }
+    ]
+  },
+  {
+    "anio": 2017,
+    "distritos": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "total": 0,
+    "meses": 12,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2017/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "c6caf40cb0aef7f62a326e02f53bb73ee7ac24f4f4106f7f5c4ff1bbcaa47c9e"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2017/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "6944e40ef5f484f89d5a580078fc7a081ab1ff2b10acb9d06576a053fe0e4a62"
+      }
+    ]
+  },
+  {
+    "anio": 2018,
+    "distritos": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "total": 0,
+    "meses": 12,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2018/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "c5301169c7d9bf1749dc76c745cc8025e1195079cb52b1c0f480fe24ee570658"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2018/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "6e6f59a33446cbdade9f1cd5a2cbfed90d9597ab3e04f3f98e6e79ecb28ce117"
+      }
+    ]
+  },
+  {
+    "anio": 2019,
+    "distritos": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "total": 0,
+    "meses": 6,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2019/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "5d3e86612c3284c6f4df5e319d4ca57c6072b15cde39dc8dd49a9aa9f4f373e9"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2019/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "a8adb2b671c8f82074baa6282ba5be4ee2c39662547aee05e93d1710230af878"
+      }
+    ]
+  },
+  {
+    "anio": 2020,
+    "distritos": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "total": 0,
+    "meses": 12,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2020/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "ba6123080fde6252c701f38001dddd1e9b38daf3153d182f7b7e52fe96f7f47e"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2020/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "831f8d765faf09be652481212d830f4c2dc42b79b628f3454163f8b922d6423a"
+      }
+    ]
+  },
+  {
+    "anio": 2021,
+    "distritos": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "total": 0,
+    "meses": 12,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2021/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "9da8229b348b8cf3acb544586c2be434e1676f19ddde8b382a4cb6a3628ea185"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2021/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "0ae737367049d4d38745a56de0db89f8b405b08cfbcb8c452a5a03ccf5903c5d"
+      }
+    ]
+  },
+  {
+    "anio": 2022,
+    "distritos": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "total": 0,
+    "meses": 12,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2022/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "d01f51b501a5230bf8e21407b735b8993130052718913717d72c6f52d7203be5"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2022/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "885858cf075a4f0090e3b608206b47ffd9394c47d49becd604087b8f37186085"
+      }
+    ]
+  },
+  {
+    "anio": 2023,
+    "distritos": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "total": 0,
+    "meses": 12,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2023/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "31777a86eea7f747817b2b350e22c4595be0755bf150c0a5e44ee10b43da7b81"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2023/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "7e1630d1cffc864b00ddee5ef4c3b3377e24ba47b703b5efb74136c65742d962"
+      }
+    ]
+  },
+  {
+    "anio": 2024,
+    "distritos": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "total": 0,
+    "meses": 12,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2024/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "c66a874c6eb5fbdcf44ed7bb6de6406d53fc1f9bfdf21bede31e00716610781d"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2024/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "1e52508301656babdaddd41ba119534981e2575df21b4464a754c23afc2e1912"
+      }
+    ]
+  },
+  {
+    "anio": 2025,
+    "distritos": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "total": 0,
+    "meses": 6,
+    "fuentes": [
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2025/Distritos/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "7ba021ac2a2f1c23572e6b314feabd9c11c87f6faf1cb7df7654da2d36b1ea65"
+      },
+      {
+        "url": "https://www.valencia.es/estadistica/MasAcc/2025/Ciudad/LicenciasConstruccionOcupacion/T0002_C.csv",
+        "sha256": "cfaf19fc26ecc44b86d0ce9d8855445399f62082d354ac2b3a45d08c5bb963b1"
+      }
+    ]
+  }
+]

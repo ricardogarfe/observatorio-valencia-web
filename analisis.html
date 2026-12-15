@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Análisis histórico · Observatorio de València</title>
+  <link rel="stylesheet" href="observatorio.css?v=7">
+  <script src="observatorio.js?v=13" defer></script>
+  <link rel="stylesheet" href="obras.css">
+  <link rel="stylesheet" href="analisis.css?v=4">
+  <script src="expedientes.js?v=11" defer></script>
+  <script src="analisis.js?v=4" defer></script>
+</head>
+<body>
+<nav class="site-nav" aria-label="Menú principal">
+  <div class="site-nav-inner">
+    <a class="site-brand" href="resumen.html">Observatorio de València</a>
+    <div class="site-links">
+      <a href="resumen.html">Visión general</a>
+      <a href="index.html">Viviendas turísticas</a>
+      <a href="obras.html">Obras y usos</a>
+      <a href="analisis.html" aria-current="page">Análisis</a>
+      <a href="proyeccion.html">Proyección urbana</a>
+      <a href="investigacion.html">Investigación</a>
+      <a href="fuentes.html">Fuentes</a>
+    </div>
+  </div>
+</nav>
+<main class="analysis">
+  <header class="page-title">
+    <h1>Cómo cambia València</h1>
+    <p>Construcción autorizada, población empadronada y actividad fiscal por barrios.</p>
+  </header>
+  <nav class="analysis-links" aria-label="Secciones del análisis">
+    <a href="resumen.html#trends">Licencias 2015–2025</a><a href="#ciudad">Ciudad</a><a href="#distritos">Distritos</a><a href="#barrios">Barrios</a><a href="#iae">Recibos IAE</a><a href="#paisaje">Paisaje urbano</a><a href="#expedientes">Expedientes</a>
+  </nav>
+  <p id="status" role="status">Cargando series históricas…</p>
+  <div id="analysis-data" hidden>
+    <section class="analysis-section" id="ciudad" aria-labelledby="city-title">
+      <div class="section-heading"><h2 id="city-title">Qué se autoriza en la ciudad</h2><p id="city-range"></p></div>
+      <div id="city-findings" class="findings"></div>
+      <p id="city-reading" class="city-reading"></p>
+      <div class="analysis-grid">
+        <section class="surface" aria-labelledby="city-chart-title">
+          <h3 id="city-chart-title">Evolución anual</h3>
+          <div class="controls"><label>Indicador <select id="city-metric"></select></label></div>
+          <div id="city-chart" class="bars" aria-live="polite"></div>
+          <p id="city-units" class="note"></p>
+        </section>
+        <section class="surface" aria-labelledby="uses-title">
+          <h3 id="uses-title">Licencias por uso</h3>
+          <p class="note">Categorías del Anuario municipal. Las licencias de vivienda cuentan expedientes en esa categoría. Las viviendas autorizadas cuentan unidades.</p>
+          <div class="scroll"><table id="uses" aria-labelledby="uses-title"></table></div>
+        </section>
+      </div>
+      <p class="source-note">Anuario municipal, capítulo de licencias de construcción y rehabilitación, y Padrón municipal al 1 de enero. <a href="https://www.valencia.es/cas/estadistica/anuario-por-capitulos">Tablas de licencias</a> · <a href="#barrios">Cortes y fuentes del padrón</a>.</p>
+    </section>
+
+    <section class="analysis-section" id="distritos" aria-labelledby="district-title">
+      <div class="section-heading"><h2 id="district-title">Dónde cambia la actividad</h2><p id="district-range"></p></div>
+      <div class="surface">
+        <p id="district-finding"></p>
+        <div class="controls"><label>Ordenar distritos por <select id="district-order">
+          <option value="latest">Viviendas autorizadas en el último año</option>
+          <option value="change">Cambio en viviendas autorizadas</option>
+          <option value="population">Cambio en población empadronada</option>
+        </select></label></div>
+        <div class="scroll short-table"><table id="district-table" aria-labelledby="district-title"></table></div>
+        <p class="note">Las licencias se acumulan durante el año. Las cifras del padrón corresponden al 1 de enero de cada año indicado. La comparación sitúa las dos series en el mismo distrito. Para vincular una autorización a población adicional harían falta datos de terminación y ocupación.</p>
+      </div>
+    </section>
+
+    <section class="analysis-section" id="barrios" aria-labelledby="population-title">
+      <div class="section-heading"><h2 id="population-title">Cómo cambia la población por barrio</h2><p>Padrón municipal al 1 de enero</p></div>
+      <div class="analysis-grid">
+        <section class="surface" aria-labelledby="population-ranking">
+          <h3 id="population-ranking">Comparar dos cortes</h3>
+          <div class="controls">
+            <label>Distrito <select id="population-district"></select></label>
+            <label>Desde <select id="population-start"></select></label>
+            <label>Hasta <select id="population-end"></select></label>
+            <label>Orden <select id="population-order"><option value="rise">Mayor aumento</option><option value="fall">Mayor descenso</option><option value="relative">Mayor aumento relativo</option></select></label>
+          </div>
+          <p id="population-finding" aria-live="polite"></p>
+          <div class="scroll short-table"><table id="population-table" aria-labelledby="population-ranking"></table></div>
+        </section>
+        <section class="surface" aria-labelledby="barrio-title">
+          <h3 id="barrio-title">Histórico del barrio</h3>
+          <div class="controls"><label>Barrio <select id="population-barrio"></select></label></div>
+          <div id="population-chart" class="bars" aria-live="polite"></div>
+          <p class="note">Cada barra corresponde a un corte publicado. Las fechas intermedias solo aparecen cuando hay dato.</p>
+          <a href="#iae">Consultar recibos IAE del barrio</a>
+        </section>
+      </div>
+      <p class="source-note">Cifras del padrón municipal, tablas 2.4 y 2.5. <a href="fuentes.html#padron">Ediciones y cortes 2015–2025</a> · <a href="https://www.valencia.es/estadistica/Padron/2023/Padron2023Cast.pdf#page=31">Edición 2023</a> · <a href="https://www.valencia.es/estadistica/Padron/2025/Padron2025Cast.pdf#page=31">Edición 2025</a>.</p>
+    </section>
+
+    <section class="analysis-section" id="iae" aria-labelledby="iae-title">
+      <div class="section-heading"><h2 id="iae-title">Recibos IAE por barrio</h2><p>Impuesto sobre Actividades Económicas</p></div>
+      <div class="surface">
+        <p>El portal municipal agrupa los recibos por ejercicio fiscal y barrio. «Actividad local» es el subconjunto de recibos vinculados a actividades en locales físicos. Una misma entidad o local puede estar asociado a varios recibos. La serie mide registros fiscales y sirve como contexto de actividad económica.</p>
+        <div class="controls"><label>Barrio <select id="iae-barrio"></select></label></div>
+        <div class="scroll"><table id="iae-table" aria-labelledby="iae-title"></table></div>
+        <p id="iae-coverage" class="note"></p>
+        <p class="note">Los recibos disponibles no identifican establecimientos únicos, ni fechas de apertura o cierre. Los ejercicios con distinta cobertura territorial se leen barrio a barrio.</p>
+        <p class="source-note"><a href="https://opendata.vlci.valencia.es/es/dataset/recibos_iae_2020-2026">Datos abiertos de València y diccionario de campos</a>.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="analysis-section" id="paisaje" aria-labelledby="landscape-title">
+    <p><a href="investigacion.html#hitos">Consultar usos documentados, finales de obra y primeras ocupaciones →</a></p><div class="section-heading"><h2 id="landscape-title">Qué podemos comprobar sobre el paisaje urbano</h2></div>
+    <div class="analysis-grid">
+      <section class="surface">
+        <h3>Señales disponibles</h3>
+        <ul class="evidence-list">
+          <li><strong>Cambio de usos autorizados.</strong> Comparar el número y el peso de cada categoría en las licencias. La agrupación municipal «Hoteles/Pensiones/Residencias» solo permite seguir el conjunto.</li>
+          <li><strong>Rehabilitación del tejido existente.</strong> Seguir por separado la rehabilitación integral y parcial, y localizar los distritos donde se concentra.</li>
+          <li><strong>Distribución territorial.</strong> Contrastar la concentración de viviendas autorizadas con el cambio del padrón. En cada barrio se puede añadir la evolución fiscal del IAE y el contexto turístico de la fecha disponible.</li>
+        </ul>
+      </section>
+      <section class="surface">
+        <h3>Evidencia para medir la transformación material</h3>
+        <ol class="evidence-list">
+          <li>Conseguir expedientes con parcela, uso anterior y final, superficie, altura y fechas de inicio, final de obra o primera ocupación.</li>
+          <li>Verificar por parcela lo ejecutado con Catastro y ortofotos de dos fechas comparables. Los cambios de uso interiores requieren el expediente o el título de actividad.</li>
+          <li>Comparar por barrio las viviendas terminadas, los metros cuadrados añadidos o rehabilitados y las conversiones de uso. Publicar junto a cada serie qué años y zonas cubre.</li>
+        </ol>
+        <p class="note">Esta comprobación queda pendiente de datos de ejecución y de una comparación parcelaria.</p>
+      </section>
+    </div>
+    <p class="source-note"><a href="obras.html#mapa">Mapa de licencias y planeamiento</a> · <a href="index.html">Inventario turístico y contexto por barrio</a>.</p>
+  </section>
+  <section class="analysis-section" id="expedientes" aria-labelledby="expedientes-title">
+    <div class="section-heading"><h2 id="expedientes-title">Expedientes y seguimiento por barrio</h2><p id="expedientes-corte"></p></div>
+    <div class="surface">
+      <p>Elige distrito, año y barrio. Abre una ficha para consultar sus fechas y fuentes.</p>
+      <p><a href="proyeccion.html#cobertura">Ver fichas de todos los años por barrio</a> · <a href="proyeccion.html#participa">Seguimiento de VLCParticipa</a></p><details><summary>Accesos por distrito y año de revisión</summary><div class="controls" id="review-shortcuts"></div></details>
+      <fieldset id="expedientes-controles" class="controls case-filters" aria-label="Filtros de expedientes" disabled>
+        <label>Distrito <select id="expedientes-distrito"><option>Cargando distritos…</option></select></label>
+        <label>Año <select id="expedientes-anio"><option>—</option></select></label>
+        <label>Barrio <select id="expedientes-barrio"><option>—</option></select></label>
+      </fieldset>
+      <div class="case-status" id="expedientes-estado" data-state="loading">
+        <p id="expedientes-resultado" role="status">Cargando expedientes…</p>
+        <button id="expedientes-reintentar" class="secondary" type="button" hidden>Reintentar carga</button>
+        <button id="expedientes-disponibles" class="secondary" type="button" hidden></button>
+      </div>
+      <p class="note" id="expedientes-anuario"></p>
+      <div id="expedientes-casos" class="case-list"></div>
+      <details class="case-coverage">
+        <summary>Cobertura y fuentes</summary>
+        <p id="expedientes-cobertura" class="note"></p>
+        <p class="note">«No disponible» indica que el documento del hito no se ha localizado. El corte indica hasta cuándo se consultaron fuentes públicas.</p>
+        <p class="source-note" id="expedientes-fuentes"></p>
+      </details>
+    </div>
+  </section>
+</main>
+</body>
+</html>

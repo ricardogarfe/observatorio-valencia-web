@@ -1,0 +1,44 @@
+.analysis { max-width:1280px; }
+.analysis-links { display:flex; flex-wrap:wrap; gap:0 20px; margin:0 0 24px; padding:4px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.analysis-links a { color:var(--ink); padding:7px 0; font-size:14px; text-underline-offset:4px; }
+.analysis-section { margin:28px 0; scroll-margin-top:14px; }
+.section-heading { display:flex; align-items:baseline; flex-wrap:wrap; gap:2px 14px; margin-bottom:12px; }
+.section-heading h2 { font-size:clamp(22px,3vw,30px); }
+.section-heading p { color:var(--muted); font-size:14px; }
+.analysis-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr); gap:14px; align-items:start; }
+#barrios .analysis-grid { grid-template-columns:minmax(0,1.42fr) minmax(0,1fr); }
+.findings { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-bottom:14px; }
+.finding { padding:14px 18px; border-top:2px solid var(--accent); background:var(--surface); }
+.finding strong { display:block; font-size:clamp(20px,3vw,31px); letter-spacing:-.03em; font-variant-numeric:tabular-nums; }
+.finding span { display:block; font-size:14px; color:var(--muted); }
+.city-reading { margin:0 0 14px; max-width:90ch; }
+.case-filters { border:0; padding:0; min-inline-size:0; }
+.case-status { display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; padding:9px 12px; background:var(--soft); border-radius:7px; }
+.case-status p { font-weight:620; }
+.case-status[data-state="error"] { background:#faeee1; }
+.case-coverage { margin-top:12px; }
+.case-coverage summary { cursor:pointer; font-weight:560; }
+.case-list { display:grid; gap:0; margin-top:12px; }
+.case-list details { padding:12px 0; border-top:1px solid var(--line); }
+.case-list summary { cursor:pointer; font-weight:650; }
+.case-list summary span { color:var(--muted); font-size:13px; font-weight:400; margin-left:8px; }
+.case-list dl { margin:10px 0 0; display:grid; gap:8px; }
+.case-list dl div { display:grid; grid-template-columns: minmax(110px, 1fr) minmax(0, 4fr); gap:8px; }
+.case-list dt { font-weight:570; }
+.case-list dd { margin:0; }
+.case-list dd p { margin:2px 0; }
+.source-note { font-size:13px; color:var(--muted); margin-top:10px; }
+.short-table { max-height:430px; }
+.short-table th { position:sticky; top:0; background:var(--surface); }
+#district-table th,#population-table th { white-space:nowrap; }
+:is(#population-table,#district-table) button { font:inherit; border:0; background:none; color:var(--accent); padding:3px 0; text-align:left; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
+.evidence-list { padding-left:20px; margin:10px 0; }
+.evidence-list li+li { margin-top:8px; }
+@media (max-width:780px) { .analysis-grid,#barrios .analysis-grid { grid-template-columns:minmax(0,1fr); } }
+@media (max-width:570px) { .findings { grid-template-columns:minmax(0,1fr); gap:8px; } .finding { display:grid; gap:0 12px; grid-template-columns:1fr 1.5fr; align-items:center; } }
+@media (max-width:570px) { .case-list dl div { grid-template-columns:minmax(0,1fr); gap:0; } .case-list summary span { display:block; margin:2px 0 0; } }
+@media (max-width:420px) { #population-table th,#population-table td { font-size:12px; padding-right:5px; } #population-table th:last-child,#population-table td:last-child { padding-right:0; } }
+.analysis :is(.finding,.case-list,.section-heading,.case-status) { min-width:0; overflow-wrap:anywhere; }
+@media (max-width:570px) {
+  .finding { grid-template-columns:minmax(0,1fr) minmax(0,1.5fr); }
+}

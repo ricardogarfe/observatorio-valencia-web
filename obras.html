@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Obras y usos · Observatorio de València</title>
+  <link rel="stylesheet" href="observatorio.css?v=7">
+  <script src="observatorio.js?v=13" defer></script>
+  <link rel="stylesheet" href="obras.css">
+  <script src="mapa.js" defer></script>
+  <script src="obras-mapa.js?v=10" defer></script>
+  <script src="obras.js?v=9" defer></script>
+</head>
+<body>
+<nav class="site-nav" aria-label="Menú principal">
+  <div class="site-nav-inner">
+    <a class="site-brand" href="resumen.html">Observatorio de València</a>
+    <div class="site-links">
+      <a href="resumen.html">Visión general</a>
+      <a href="index.html">Viviendas turísticas</a>
+      <a href="obras.html" aria-current="page">Obras y usos</a>
+      <a href="analisis.html">Análisis</a>
+      <a href="proyeccion.html">Proyección urbana</a>
+      <a href="investigacion.html">Investigación</a>
+      <a href="fuentes.html">Fuentes</a>
+    </div>
+  </div>
+</nav>
+<main>
+  <header class="page-title">
+    <h1>Obras y usos</h1>
+    <p>Licencias, alojamientos turísticos y programas de actuación integrada en València.</p>
+  </header>
+  <p id="status" role="status">Cargando datos municipales…</p>
+  <div id="content" hidden>
+    <div class="tabs" role="tablist" aria-label="Consultas de obras y usos">
+      <button id="tab-mapa" role="tab" type="button" aria-controls="mapa" aria-selected="true">Mapa</button>
+      <button id="tab-tendencias" role="tab" type="button" aria-controls="tendencias" aria-selected="false" tabindex="-1">Tendencias</button>
+      <button id="tab-turismo" role="tab" type="button" aria-controls="turismo" aria-selected="false" tabindex="-1">Turismo y estudiantes</button>
+      <button id="tab-planeamiento" role="tab" type="button" aria-controls="planeamiento" aria-selected="false" tabindex="-1">Planeamiento</button>
+    </div>
+
+    <section id="mapa" role="tabpanel" aria-labelledby="tab-mapa">
+      <p class="panel-intro">Cada capa conserva el ámbito de su fuente. Los colores comparan valores de un mismo indicador. Selecciona un territorio para consultar la cifra, su periodo y el contexto disponible.</p>
+      <div class="controls map-controls">
+        <label>Capa <select id="map-layer">
+          <option value="licenses">Licencias · por distrito</option>
+          <option value="actuaciones">Actuaciones documentadas · por barrio</option>
+          <option value="population">Cambio de población · por barrio</option>
+          <option value="catav">Censo CATAV · por barrio</option>
+          <option value="context">Contexto del observatorio · por barrio</option>
+          <option value="pai">Programas de urbanización · por ámbito</option>
+        </select></label>
+        <label id="map-metric-wrap">Indicador <select id="map-metric"></select></label>
+        <label id="map-period-wrap">Periodo <select id="map-period"></select></label>
+        <label id="project-use-wrap" hidden>Destino <select id="project-use"></select></label>
+        <label id="map-type-wrap" hidden>Tipo CATAV <select id="map-type"></select></label>
+        <label id="map-state-wrap" hidden>Estado CATAV <select id="map-state"></select></label>
+      </div>
+      <div class="map-layout">
+        <figure class="map-panel" aria-labelledby="map-caption">
+          <figcaption id="map-caption"></figcaption>
+          <div class="map-legend" id="map-legend"></div>
+          <div class="map-viewport">
+            <div class="zoom-controls" aria-label="Zoom del mapa">
+              <button id="map-in" type="button" aria-label="Acercar">+</button>
+              <button id="map-out" type="button" aria-label="Alejar">−</button>
+              <button id="map-urban" type="button">Zona urbana</button>
+              <button id="map-home" type="button">Municipio</button>
+            </div>
+            <svg id="works-map" viewBox="0 0 760 840" role="group" aria-label="Mapa interactivo de València"></svg>
+          </div>
+          <p id="map-note" class="note"></p>
+        </figure>
+        <aside class="map-side">
+          <div id="map-detail" class="map-detail" aria-live="polite"></div>
+          <div class="map-list">
+            <h2 id="map-list-title">Territorios</h2>
+            <label class="search-label">Buscar <input id="map-search" type="search" placeholder="Nombre" autocomplete="off"></label>
+            <div class="scroll"><table aria-labelledby="map-list-title">
+              <thead><tr><th scope="col">Nombre</th><th scope="col" class="number" id="map-value-head">Valor</th></tr></thead>
+              <tbody id="map-rows"></tbody>
+            </table></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="tendencias" role="tabpanel" aria-labelledby="tab-tendencias" hidden>
+      <div class="surface">
+        <h2>Evolución de las licencias</h2>
+        <p class="panel-intro">Series del Anuario y de los <a href="fuentes.html#obras">CSV municipales por distrito</a>. «Viviendas con licencia» cuenta unidades autorizadas y «Licencias · Viviendas» cuenta licencias clasificadas en ese uso. Una licencia puede autorizar varias viviendas. <a href="https://www.valencia.es/cas/estadistica/anuario-por-capitulos">Anuario municipal</a> · <a href="analisis.html#ciudad">Análisis histórico</a>.</p>
+        <div class="controls">
+          <label>Ámbito <select id="territory"></select></label>
+          <label>Periodicidad <select id="interval"><option value="year">Anual</option><option value="month">Mensual</option></select></label>
+          <label>Indicador <select id="metric"></select></label>
+        </div>
+        <div id="licence-chart" class="bars" aria-live="polite"></div>
+        <p class="note">Las licencias y las unidades autorizadas son medidas distintas. El detalle por uso y la serie mensual se publican para el conjunto de la ciudad.</p>
+        <div id="context" class="context"></div>
+        <p id="context-note" class="note" hidden>Contexto de 2025. Padrón a 1 de enero, VUT del registro GVA asignadas por el proyecto y recibos del Impuesto sobre Actividades Económicas por ejercicio fiscal. <a href="analisis.html#iae">Qué mide el IAE</a>.</p>
+      </div>
+    </section>
+
+    <section id="turismo" role="tabpanel" aria-labelledby="tab-turismo" hidden>
+      <div class="surface">
+        <h2>Censo municipal de alojamientos turísticos</h2>
+        <p class="panel-intro">El CATAV reúne alojamientos con título habilitante municipal otorgado o en tramitación. El corte indica cuándo se descargaron sus estados. «Registros» cuenta las filas del censo y «Plazas informadas» suma la capacidad de las filas que declaran ese campo. <a href="https://www.valencia.es/cas/urbanismo/inicio/-/content/censo-de-alojamientos-tur%C3%ADsticos-del-ayuntamiento-de-val%C3%A8ncia-catav-?uid=39409685">Ficha municipal del CATAV</a>.</p>
+        <div class="controls">
+          <label>Ámbito <select id="tourism-territory"></select></label>
+          <label>Tipo de alojamiento <select id="catav-type"></select></label>
+          <label>Corte <select id="cut"></select></label>
+        </div>
+        <p id="catav-scope"></p>
+        <p class="note" id="catav-note">El ámbito de CATAV excluye la zona del Plan Especial de Ciutat Vella. Los registros y las plazas se agrupan por el estado municipal de cada corte.</p>
+        <div class="scroll"><table aria-describedby="catav-note">
+          <thead><tr><th scope="col">Tipo</th><th scope="col">Estado</th><th scope="col" class="number">Registros</th><th scope="col" class="number">Plazas informadas</th></tr></thead>
+          <tbody id="catav"></tbody>
+        </table></div>
+      </div>
+      <div class="surface" style="margin-top:16px">
+        <h2>Alojamiento universitario · directorio parcial</h2>
+        <p class="panel-intro">La UPV publica centros cercanos a sus campus. Aquí se incluyen direcciones de València. Las plazas son capacidades anunciadas. Cada fila conserva su tipo y se consulta por separado del CATAV.</p>
+        <div class="controls"><label>Tipo del directorio <select id="student-type"></select></label></div>
+        <p id="student-summary" role="status">Cargando directorio…</p>
+        <div class="scroll"><table aria-label="Centros del directorio de la UPV">
+          <thead><tr><th>Centro</th><th>Tipo</th><th>Dirección</th><th>Barrio</th><th class="number">Plazas</th></tr></thead>
+          <tbody id="student-rows"></tbody>
+        </table></div>
+        <p class="note">La categoría «Otros del directorio» conserva los centros cuya modalidad no hemos verificado. La etiqueta HOTEL-RESIDENCIA del CATAV no acredita uso estudiantil.</p>
+        <a href="fuentes.html#universidad">Directorio, clasificación y cobertura</a>
+      </div>
+    </section>
+
+    <section id="planeamiento" role="tabpanel" aria-labelledby="tab-planeamiento" hidden>
+      <div class="surface">
+        <h2>Programas de actuación integrada</h2>
+        <p class="panel-intro">El Geoportal publica estos programas por ámbito territorial. La aprobación corresponde al programa, el replanteo al hito que fija la implantación de la urbanización y la recepción a la aceptación de esas obras. Las licencias de los edificios de cada ámbito se tramitan por separado. <a href="https://geoportal.valencia.es/server/rest/services/OPENDATA/UrbanismoEInfraestructuras/MapServer/296">Registro municipal</a> · <a href="https://geoportal.valencia.es/server/rest/services/OPENDATA/UrbanismoEInfraestructuras/MapServer/298">Capa de seguimiento</a>.</p>
+        <div class="controls"><label>Capa <select id="pai-table-layer"><option value="296">Registro municipal</option><option value="298">Seguimiento municipal</option></select></label></div>
+        <p id="pai-summary"></p>
+        <p class="note">Las fechas son hitos de urbanización. Ambas capas pueden recoger el mismo programa.</p>
+        <div class="scroll"><table>
+          <thead><tr><th scope="col">Programa</th><th scope="col">Estado</th><th scope="col">Aprobación</th><th scope="col">Replanteo</th><th scope="col">Recepción</th></tr></thead>
+          <tbody id="pai"></tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <footer class="sources">
+      <details><summary>Fuentes de los datos y la cartografía</summary><ul id="sources"></ul></details>
+    </footer>
+  </div>
+</main>
+</body>
+</html>

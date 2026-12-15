@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Investigación · Observatorio de València</title>
+  <link rel="stylesheet" href="observatorio.css?v=8">
+  <script src="observatorio.js?v=13" defer></script>
+  <link rel="stylesheet" href="obras.css">
+<link rel="stylesheet" href="investigacion.css">
+<script defer src="expedientes.js?v=11"></script>
+<script defer src="modelos.js"></script>
+<script defer src="investigacion.js?v=2"></script>
+</head>
+<body>
+<nav class="site-nav" aria-label="Menú principal">
+  <div class="site-nav-inner">
+    <a class="site-brand" href="resumen.html">Observatorio de València</a>
+    <div class="site-links">
+      <a href="resumen.html">Visión general</a>
+      <a href="index.html">Viviendas turísticas</a>
+      <a href="obras.html">Obras y usos</a>
+      <a href="analisis.html">Análisis</a>
+      <a href="proyeccion.html">Proyección urbana</a>
+      <a href="investigacion.html" aria-current="page">Investigación</a>
+      <a href="fuentes.html">Fuentes</a>
+    </div>
+  </div>
+</nav>
+<main class="overview">
+<header class="page-title"><p id="level">Investigación urbana</p><h1 id="place">València</h1>
+<p id="info" role="status">Cargando documentos…</p></header>
+<nav class="tabs" aria-label="Investigar"><a href="#hitos">Usos y ocupación</a><a href="#tendencias">Comparar cambios</a><a href="#registro">Buscar expediente</a><a href="#cambios">Consultar novedades</a><a href="proyeccion.html#escenarios">Ver escenarios</a></nav>
+<section id="signals" aria-label="Resultados del territorio"></section>
+<section class="surface" id="lectura">
+<h2>¿Qué cambios están documentados?</h2>
+<p id="reading"></p><p id="contracts"></p>
+<p class="note">La cobertura documental es parcial. Faltan importes individualizados, usos previos y actas de ocupación para medir inversión ejecutada por residente o saldo neto de vivienda. Cada enlace permite comprobar el alcance.</p>
+<a href="analisis.html#paisaje">Evidencia necesaria para demostrar cambios de uso →</a>
+</section>
+<section class="surface" id="hitos">
+<h2>Usos, fin de obra y primera ocupación</h2>
+<p id="scope-note"></p>
+<div id="milestones" class="controls"></div>
+<p class="note">Cada botón abre las fichas del territorio. Una obra puede figurar en varias categorías. Las reutilizaciones describen usos observados, sin presumir la concesión de licencia. Una licencia de primera ocupación no demuestra que haya residentes.</p>
+<details><summary>Ver la cobertura barrio a barrio</summary>
+<p>Se cuentan fichas de todas las fechas. Un guion indica que falta evidencia en esta revisión parcial. Pulsa un barrio para acotar la investigación.</p>
+<div class="scroll"><table><thead><tr><th>Barrio</th><th>Usos observados</th><th>Trámites</th><th>Fin o recepción</th><th>Primera ocupación obtenida</th></tr></thead><tbody id="matrix"></tbody></table></div></details>
+<details id="city-only"><summary>Referencias sin barrio confirmado · solo ciudad</summary><div id="unplaced"></div></details>
+<details><summary>Serie municipal de primera ocupación · 2011–2025</summary>
+<p id="occ-label"></p>
+<p class="note">La tabla municipal T0002 cuenta viviendas con licencia. Desde 2016 presenta ceros en los 19 distritos. Esos ceros no permiten descartar primeras ocupaciones. Existe también un <a href="https://sede.valencia.es/sede/registro/procedimiento/UR.LC.190?lang=1">trámite de declaración responsable</a>. La cobertura entre ambas vías no se ha conciliado. Las cifras no se suman a las fichas individuales.</p>
+<div class="scroll"><table><thead><tr><th>Año</th><th>Viviendas con licencia de primera ocupación</th><th>Contraste municipal</th></tr></thead><tbody id="occupation"></tbody></table></div></details>
+<p id="sessions" class="note"></p>
+<a href="fuentes.html#fuentes-hitos">Método y límites</a> · <a href="hitos_documentales.csv" download>Descargar hitos de la ciudad en CSV</a>
+</section>
+<section class="surface" id="tendencias">
+<h2>¿Qué barrios cambian más?</h2>
+<div class="controls"><label>Ordenar de mayor a menor<select id="order">
+<option value="tasa">Variación de población (%)</option><option value="delta">Cambio en residentes</option>
+<option value="iae">Cambio en recibos IAE de actividad local</option><option value="vut">VUT por 1.000 residentes</option>
+<option value="hoteles">Hoteles · CATAV</option><option value="hostales">Hostales · CATAV</option><option value="residencias">Residencias universitarias</option></select></label></div>
+<p id="periods"></p><div class="scroll"><table><thead><tr><th>Barrio</th><th>Δ personas</th><th>Δ %</th><th>Δ IAE local</th><th>VUT / mil</th><th>Hoteles</th><th>Hostales</th><th>Residencias</th></tr></thead><tbody id="areas"></tbody></table></div>
+<p class="note">Δ resta el valor inicial al final. El IAE cuenta recibos, no locales únicos. GVA 2025 tiene asignación parcial. CATAV cuenta registros concedidos y tiene cobertura parcial fuera de Ciutat Vella. El directorio universitario recoge una selección de residencias. Un guion indica dato no disponible. Las cifras de alojamiento son fotografías de cada fuente.</p>
+<h3 id="mix"></h3><div class="scroll"><table><thead><tr><th>Distrito</th><th>Licencias de vivienda</th><th>Licencias totales</th><th>Cuota vivienda (%)</th><th>Δ puntos</th><th>Viviendas autorizadas</th></tr></thead><tbody id="districts"></tbody></table></div>
+<p class="note">Anuario municipal, tablas 2 y 3. Una licencia puede incluir varias viviendas. La cuota compara usos dentro de las licencias y el cambio se mide frente al ejercicio anterior. No se distribuyen cifras del distrito entre sus barrios.</p>
+<a href="fuentes.html">Consultar fuentes y cobertura</a> · <a href="resumen.html#comparador">Comparar territorios</a>
+</section>
+<section class="surface" id="registro">
+<h2>Registro documental</h2>
+<div class="controls"><label>Buscar por título, barrio, propuesta o expediente<input type="search" id="q"></label>
+<label>Contenido<select id="kind"><option value="">Todo</option><option value="uso">Usos anterior y final documentados</option><option value="tramite">Trámites de cambio de uso</option><option value="fin">Fin comunicado o recepción</option><option value="ocupada">Primera ocupación obtenida</option><option value="pendiente">Primera ocupación pendiente en la fuente</option><option value="c">Actuaciones</option><option value="p">VLCParticipa</option><option value="e">Con contrato vinculado en VLCParticipa</option><option value="m">Con intervención material en VLCParticipa</option><option value="h">Seguimiento hotelero</option></select></label>
+<button id="clear" class="secondary">Ver selección completa</button></div>
+<p id="count" role="status"></p><div id="rows"></div><button id="more">Mostrar más</button>
+</section><section class="surface" id="cambios"><h2>Vigilancia documental · ciudad</h2>
+<p id="watch">Cargando revisiones…</p>
+<p class="note">La fecha indica cuándo se incorporó el cambio al archivo. Un alta puede corresponder a una obra antigua. Las coincidencias de texto requieren revisión. Solo se rastrean las actas incorporadas. Los enlaces de esta sección abren el ámbito municipal.</p>
+<details><summary>Ver cambios entre versiones</summary><div id="events"></div></details>
+</section></main></body></html>

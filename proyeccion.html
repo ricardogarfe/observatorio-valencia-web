@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyección urbana · Observatorio de València</title>
+  <link rel="stylesheet" href="observatorio.css?v=8">
+  <script src="observatorio.js?v=13" defer></script>
+  <link rel="stylesheet" href="obras.css">
+  <link rel="stylesheet" href="analisis.css?v=4">
+  <link rel="stylesheet" href="proyeccion.css?v=5">
+  <script src="expedientes.js?v=11" defer></script>
+  <script defer src="modelos.js"></script>
+  <script src="proyeccion.js?v=7" defer></script>
+</head>
+<body>
+<nav class="site-nav" aria-label="Menú principal">
+  <div class="site-nav-inner">
+    <a class="site-brand" href="resumen.html">Observatorio de València</a>
+    <div class="site-links">
+      <a href="resumen.html">Visión general</a>
+      <a href="index.html">Viviendas turísticas</a>
+      <a href="obras.html">Obras y usos</a>
+      <a href="analisis.html">Análisis</a>
+      <a href="proyeccion.html" aria-current="page">Proyección urbana</a>
+      <a href="investigacion.html">Investigación</a>
+      <a href="fuentes.html">Fuentes</a>
+    </div>
+  </div>
+</nav>
+<main class="overview">
+  <header class="page-title">
+    <h1>Proyección urbana</h1>
+    <p id="place" role="status">Cargando actuaciones…</p>
+  </header>
+  <div id="report" hidden>
+    <nav class="analysis-links">
+      <a href="#cobertura">Cobertura</a><a href="#escenarios">Escenarios</a><a href="#inventario">Inventario</a>
+      <a href="obras.html?capa=actuaciones#mapa">Mapa de actuaciones</a>
+      <a href="#hoteles">Suspensiones hoteleras</a><a href="#participa">Presupuestos participativos</a><a href="#revision">Revisión de actas</a><a href="#historial">Historial</a><a href="resumen.html">Ficha estadística</a>
+    </nav>
+    <details class="surface" id="cobertura">
+      <summary id="coverage-title">Cobertura por barrio</summary>
+      <p>Selecciona un barrio para consultar sus fuentes. La tabla abarca toda la ciudad. «Sin ficha» indica una laguna de la revisión. Los recuentos de fichas incluyen planeamiento, antecedentes históricos y tramos de obras compartidas. Una ficha no equivale a una licencia.</p>
+      <label><input type="checkbox" id="pending-only"> Solo barrios sin ficha</label>
+      <div class="table-scroll"><table><thead><tr><th>Barrio</th><th>Distrito</th><th>Fichas</th><th>Propuestas elegidas</th></tr></thead><tbody id="coverage-rows"></tbody></table></div>
+    </details>
+    <section class="surface" id="escenarios">
+      <div class="compare-head"><h2>Viviendas de nueva planta documentadas</h2>
+        <label>Horizonte <select id="horizon"><option>2027</option><option selected>2030</option><option>2035</option></select></label>
+      </div>
+      <p>Capacidad anunciada con fin previsto hasta el año elegido. Cada escenario incluye el anterior. Si coinciden, las etapas adicionales no aportan viviendas con fecha dentro del horizonte. Las cifras sin año se muestran aparte y también son acumuladas. El total depende de las fichas localizadas y puede cambiar si se revisan los plazos.</p>
+      <div id="scenarios" class="findings" aria-live="polite"></div>
+      <p id="outlook"></p>
+      <details><summary>Desglosar por último hito y consultar plazos históricos</summary>
+      <p>Grupos independientes de vivienda nueva. El fin comunicado no acredita ocupación. Los proyectos sin fecha quedan fuera del horizonte. Un guion indica dato ausente o no aplicable.</p>
+      <div class="table-scroll"><table><thead><tr><th>Hito</th><th>Fichas</th><th>Viviendas</th><th>Fin previsto hasta el horizonte</th><th>Sin fecha de fin</th></tr></thead><tbody id="hitos-cartera"></tbody></table></div>
+      <h3>Replanteo a recepción de urbanización · ciudad</h3><div id="plazos"></div>
+      <p class="note">Registro PAI, capa 296. Solo programas con ambas fechas válidas. Estos plazos describen urbanización y no permiten estimar la entrega de viviendas. <a href="fuentes.html#obras">Fuente municipal</a></p>
+      </details>
+      <div class="table-scroll"><table id="portfolio"><thead><tr><th>Proyecto</th><th>Barrio</th><th>Última evidencia</th><th>Viviendas</th><th>Fin previsto</th></tr></thead><tbody></tbody></table></div>
+      <p class="note">Una ficha puede agrupar varias licencias. Se excluyen actuaciones suspendidas, terminadas y reformas. No se descuentan demoliciones ni se estima población futura. La fecha de la evidencia indica cuándo se documentó el hito.</p>
+    </section>
+    <section class="surface">
+      <h2>Contexto y tendencias</h2><p id="context"></p>
+      <p id="patterns"></p>
+      <div class="table-scroll"><table><thead><tr><th>Indicador del territorio</th><th>Valor</th><th>Fuente y cobertura</th></tr></thead><tbody id="evidence"></tbody></table></div>
+      <p class="note">Los recibos miden actividad fiscal. Las fuentes de alojamiento pueden solaparse y se muestran por separado. Sus registros no permiten determinar si un inmueble ha cambiado de uso.</p>
+      <p class="note">Padrón a 1 de enero y licencias municipales de construcción de uso vivienda. Los cambios simultáneos no demuestran causalidad. <a href="fuentes.html">Fuentes y metodología</a></p>
+    </section>
+    <section class="surface" id="inventario">
+      <div class="compare-head"><h2>Inventario de actuaciones</h2><button class="secondary" id="reset">Limpiar filtros</button></div>
+      <p>Consulta todas las revisiones del territorio. Los filtros de esta tabla solo afectan al inventario y a su CSV.</p>
+      <div class="controls">
+        <label>Buscar<input type="search" id="search" placeholder="Dirección o expediente"></label>
+        <label>Estado documentado<select id="stage"></select></label>
+        <label>Intervención<select id="kind"></select></label>
+        <label>Destino previsto<select id="use"></select></label>
+        <label>Revisión<select id="period"></select></label>
+        <label>Fuente<select id="source"></select></label>
+      </div>
+      <div class="compare-head"><p role="status" id="count"></p>
+        <div><button id="csv" class="secondary">CSV de fichas</button> <button id="print" class="secondary">Imprimir / PDF</button></div>
+      </div>
+      <p id="filters-used" class="note"></p><div id="cases" class="case-list"></div>
+    </section>
+    <section class="surface" id="hoteles">
+      <h2>Seguimiento de suspensiones hoteleras</h2><p>Esta tabla conserva el grupo inicial de expedientes. <a href="investigacion.html?hito=tramite#registro">Consultar también los recursos y levantamientos de suspensión localizados en 2026</a>.</p>
+      <p id="hotel-count"></p>
+      <p class="note">Se buscó por expediente y, cuando constaba, por vía o resolución. La fecha corresponde al último acuerdo localizado. Sin documento posterior, la vigencia actual de la suspensión y el resultado de la solicitud quedan sin verificar.</p>
+      <div class="table-scroll"><table><thead><tr><th>Referencia y acuerdo</th><th>Ubicación</th><th>Última evidencia</th><th>Resolución posterior</th></tr></thead><tbody id="hotel-list"></tbody></table></div>
+    </section>
+    <section class="surface" id="participa">
+      <h2>Presupuestos participativos · 2025–2026</h2>
+      <p>Seguimiento de las propuestas elegidas en VLCParticipa. Pulsa una categoría para ver las fichas. El filtro de contratación se solapa con los estados del portal.</p>
+      <div id="contract-summary" class="findings"></div>
+      <p class="note" id="contract-period"></p>
+      <p>Un contrato puede abarcar varias propuestas. La cobertura del buscador general termina en junio. Se añaden las adjudicaciones menores disponibles y dos licitaciones localizadas en Gobierto. La adjudicación de obras por sí sola no acredita su inicio. La revisión material exige otra fuente que identifique la actuación realizada.</p>
+      <div id="proposal-counts"></div>
+      <p class="note">«Ejecutado» se refiere a la propuesta, que puede consistir en redactar un proyecto o suministrar material. «En ejecución» identifica el hito de ejecución del proyecto. Cuando vuelve a figurar tramitación se indica «Ejecución con revisión». La fecha de consulta no es la fecha de obra.</p>
+      <div class="controls">
+        <label>Estado, contrato o evidencia<select id="proposal-phase"></select></label>
+        <label>Buscar<input type="search" id="proposal-search" placeholder="Número, expediente o texto"></label>
+        <button class="secondary" id="proposal-clear">Ver todas</button>
+        <button class="secondary" id="proposal-csv">Descargar CSV</button>
+      </div>
+      <p id="participa-summary" role="status"></p>
+      <div class="table-scroll"><table><thead><tr><th>Propuesta y ámbito</th><th>Seguimiento municipal</th><th>Obra y contratación</th></tr></thead><tbody id="proposal-list"></tbody></table></div>
+      <p class="note">Se cruzaron los números y los objetos de contratación. Para consultar un contrato menor copia el expediente en el buscador enlazado y selecciona el mes de adjudicación. Las fechas de obra y del portal pueden diferir. Sin contraste adicional indica que no se incorpora otra fuente. No descarta una contratación. Las propuestas no se suman a las viviendas proyectadas.</p>
+      <p class="note">El <a href="https://www.valencia.es/documents/d/guest/1127-resultats-votacio-vlc-participa#page=4">informe municipal</a> indica 80 barrios beneficiados. Las tablas permiten identificar 77 por nombre. Los proyectos compartidos se muestran en cada barrio citado y una sola vez en la ciudad. Los distritos siguen la agrupación del informe. Se dejan sin barrio las propuestas de distrito y la 7412, que figura en Algirós con el nombre de Camí Fondo, de Camins al Grau.</p>
+      <a href="datos_participa.json" download>Descargar propuestas y referencias</a> · <a href="fuentes.html#seguimiento-participa">Método y límites</a>
+    </section>
+    <section class="surface" id="revision">
+      <h2>Revisión de actas · València</h2>
+      <p>Este lote reúne las referencias pendientes detectadas en documentos municipales de 2024 a 2026. Abarca toda la ciudad y se consulta al margen de los filtros del inventario. Cada enlace abre la página de origen.</p>
+      <details><summary id="audit-count"></summary>
+        <div class="table-scroll"><table><thead><tr><th>Referencia</th><th>Resultado</th><th>Motivo o actuación</th></tr></thead><tbody id="audit"></tbody></table></div>
+      </details>
+    </section>
+    <section class="surface" id="historial"><h2>Historial de la ciudad</h2>
+      <p>Versiones locales verificadas. El primer registro es la línea de base. La fecha de archivo puede ser posterior al periodo de la fuente.</p>
+      <div class="table-scroll"><table><thead><tr><th>Archivo local</th><th>Fuente</th><th>Cobertura</th><th>Cambios</th></tr></thead><tbody id="versions"></tbody></table></div>
+      <p id="health" role="status"></p>
+    </section>
+  </div>
+</main>
+</body></html>

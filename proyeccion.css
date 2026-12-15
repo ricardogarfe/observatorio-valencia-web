@@ -1,0 +1,44 @@
+#scenarios { margin:20px 0; }
+#scenarios .finding { background:var(--paper); }
+#scenarios small { display:block; color:var(--muted); }
+#cases summary span { display:block; margin:4px 0; }
+#cases details { overflow-wrap:anywhere; }
+#portfolio button { color:var(--accent); background:none; font:inherit; border:0; text-align:left; text-decoration:underline; cursor:pointer; padding:0; }
+#inventario select { max-width:min(100%,265px); }
+#historial .table-scroll { max-height:380px; }
+#revision summary { cursor:pointer; color:var(--accent); }
+#revision td:last-child { white-space:normal; min-width:220px; }
+@media print {
+  #revision { display:none; }
+  .compare-head label,.site-nav,.scope,.analysis-links,.controls,#historial,button.secondary,select { display:none !important; }
+  .overview .table-scroll { overflow:visible; }
+  .overview table { min-width:0; width:100%; }
+  .overview tr { break-inside:avoid; }
+  .overview td,.overview th { white-space:normal; font-size:11px; }
+  .surface { border:0; padding:0; }
+  .case-list details,.finding { break-inside:avoid; }
+  .case-list a::after { content:' (' attr(href) ')'; font-size:9px; }
+}
+
+#participa .table-scroll { max-height:420px; }
+#participa td, #hoteles td { white-space:normal; text-align:left; }
+#participa summary { cursor:pointer; color:var(--accent); margin-bottom:12px; }
+@media print { #participa details { display:none; } }
+
+#cobertura summary { cursor:pointer; font-weight:600; }
+#cobertura .table-scroll { max-height:400px; margin-top:12px; }
+@media print { #cobertura { display:none; } }
+#proposal-counts {display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+#proposal-counts button[aria-pressed=true] {background:var(--accent);color:white}
+#proposal-list td {vertical-align:top;min-width:145px;max-width:380px;padding:12px}
+#proposal-list td:first-child {min-width:220px}
+#proposal-list td p {margin:0 0 8px}
+#proposal-list details summary {margin:6px 0}
+#participa select {max-width:100%}
+#participa th {position:sticky;top:0;background:var(--paper);text-align:left}
+@media print {#proposal-counts,#participa .table-scroll {display:none}}
+
+#contract-summary small { display:block; font-size:0.87rem; }
+#proposal-list td:last-child { min-width:260px; overflow-wrap:anywhere; }
+#proposal-list td { vertical-align:top; }
+#proposal-phase { max-width:min(100%,285px); }
